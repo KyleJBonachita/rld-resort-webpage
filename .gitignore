@@ -1,3 +1,12 @@
-# Previous generated placeholder; the live page uses real RLD Resort media.
-images/resort-hero.png
+node_modules
+dist
+.impeccable/config.local.json
+.env
+.env.local
+.wrangler/
 
+# Internal notes for AI agents and the design process (kept on this laptop only)
+AGENTS.md
+PRODUCT.md
+DESIGN.md
+.impeccable/

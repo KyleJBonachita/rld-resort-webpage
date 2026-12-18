@@ -1,0 +1,62 @@
+:root {
+  /* Island palette */
+  --sky: #5fb8e8;
+  --sky-pale: #c4e9f8;
+  --sea: #1d86c4;
+  --sea-deep: #0d5a8c;
+  --sea-ink: #0a3d5e;
+  --foam: #f4fbff;
+  --sand: #ecd6ae;
+  --sand-pale: #f8eedb;
+  --sand-deep: #c99d62;
+  --dune: #f3e2c0;
+  --coconut: #23774a;
+  --coconut-deep: #14502f;
+  --frond: #8fd19e;
+  --terra: #a94a29;
+  --terra-deep: #7d3218;
+  --sun: #ffc93c;
+  --sun-deep: #f5a623;
+  --cream: #fff7e8;
+  --ink: #14303a;
+  --ink-soft: #3c5560;
+  --night: #071a2b;
+  --night-2: #0d2b40;
+  --firefly: #f8e57c;
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque Variable', 'Trebuchet MS', sans-serif;
+  --font-body: 'Figtree Variable', system-ui, sans-serif;
+  --step--1: clamp(0.84rem, 0.8rem + 0.15vw, 0.92rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.12rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem);
+  --step-2: clamp(1.5rem, 1.3rem + 0.9vw, 2.1rem);
+  --step-3: clamp(2.1rem, 1.6rem + 2.2vw, 3.6rem);
+  --step-4: clamp(3.2rem, 2rem + 5.4vw, 6rem);
+
+  /* Space */
+  --space-xs: 0.5rem;
+  --space-s: 0.85rem;
+  --space-m: clamp(1.1rem, 0.9rem + 1vw, 1.6rem);
+  --space-l: clamp(1.8rem, 1.3rem + 2vw, 3rem);
+  --space-xl: clamp(3rem, 2rem + 4vw, 5.5rem);
+  --space-2xl: clamp(4.5rem, 3rem + 7vw, 9rem);
+  --gutter: clamp(1.1rem, 0.6rem + 2.5vw, 3rem);
+  --max: 1240px;
+
+  --radius: 16px;
+  --radius-s: 10px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --shadow: 0 18px 40px -18px rgb(10 61 94 / 0.45), 0 4px 10px -4px rgb(10 61 94 / 0.2);
+  --shadow-warm: 0 18px 40px -18px rgb(125 50 24 / 0.55), 0 4px 10px -4px rgb(125 50 24 / 0.25);
+
+  /* Wave seam mask (tileable) */
+  --tile: clamp(260px, 30vw, 400px);
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40' preserveAspectRatio='none'%3E%3Cpath d='M0 20 C 50 0, 150 0, 200 20 S 350 40, 400 20 V40 H0Z' fill='%23000'/%3E%3C/svg%3E");
+
+  /* Sky (driven by daycycle.js) */
+  --sky-top: #4fb0e6;
+  --sky-bottom: #c4e9f8;
+  --nav-h: 76px;
+}

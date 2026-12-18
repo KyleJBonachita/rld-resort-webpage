@@ -1,0 +1,2082 @@
+[
+ {
+  "id": "osm-n7234364787",
+  "name": "Aeneas",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.155978,
+  "lng": 123.495608,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: barbecue, filipino."
+ },
+ {
+  "id": "osm-n5119779837",
+  "name": "Aloha's Grill",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.164345,
+  "lng": 123.486249,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4693194789",
+  "name": "Ang Dapog ni Nanay Carmen",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.129125,
+  "lng": 123.632223,
+  "town": "Lazi",
+  "near": true,
+  "desc": "Cuisine: regional.",
+  "phone": "+63 917 523 9220"
+ },
+ {
+  "id": "osm-n6361725485",
+  "name": "Annabells",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.159514,
+  "lng": 123.492171,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w711565559",
+  "name": "Arbie's Bake Shop",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.125343,
+  "lng": 123.635814,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3884394982",
+  "name": "Atong Botica",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.214169,
+  "lng": 123.513572,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6028699086",
+  "name": "Ayan‘s Place",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.297513,
+  "lng": 123.60329,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": "Cuisine: filipino."
+ },
+ {
+  "id": "osm-w332358914",
+  "name": "Baha Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.151747,
+  "lng": 123.499195,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: regional, burger, coffee shop, fish.",
+  "hours": "Mo-Su 16:00-23:30"
+ },
+ {
+  "id": "osm-n6682376585",
+  "name": "Bakery",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.154876,
+  "lng": 123.496773,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5520545728",
+  "name": "Bakhawan Sutukil",
+  "cats": [
+   "local",
+   "food"
+  ],
+  "lat": 9.214006,
+  "lng": 123.511723,
+  "town": "Siquijor",
+  "near": false,
+  "desc": "Sutukil: fresh seafood grilled, in soup, or as kinilaw.",
+  "hours": "Mo-Sa 19:00-23:00"
+ },
+ {
+  "id": "osm-n5676786676",
+  "name": "Bar and Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.134598,
+  "lng": 123.53249,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n7083357085",
+  "name": "Beach Bad and Smoothies",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.160876,
+  "lng": 123.489907,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4607599490",
+  "name": "Bell View Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.214581,
+  "lng": 123.51354,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "Cuisine: pasta, pizza, filipino, burger.",
+  "phone": "+63 917 700 8501"
+ },
+ {
+  "id": "osm-w105250322",
+  "name": "Blackbelt Grill",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.164713,
+  "lng": 123.48581,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n14026391501",
+  "name": "Bóta Siquijor",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.158389,
+  "lng": 123.498181,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11575767671",
+  "name": "Bucafe",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.166025,
+  "lng": 123.523521,
+  "town": "San Juan",
+  "near": false,
+  "desc": "Cuisine: coffee shop.",
+  "hours": "Mo, Tu, Th-Su"
+ },
+ {
+  "id": "osm-n4776082621",
+  "name": "C zar  's place",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.161238,
+  "lng": 123.506074,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4535645789",
+  "name": "Café El Monte",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.125,
+  "lng": 123.635728,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6489920485",
+  "name": "café gosé",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.261192,
+  "lng": 123.652555,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w717441794",
+  "name": "Campalanas Public Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.121378,
+  "lng": 123.578177,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4728727290",
+  "name": "Canteen",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.214253,
+  "lng": 123.514628,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6248214486",
+  "name": "Carenderia de Seanlhyan",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.144651,
+  "lng": 123.509787,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: regi."
+ },
+ {
+  "id": "osm-n4568159192",
+  "name": "Chekesh Bar-B-Q",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.144924,
+  "lng": 123.509301,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: grill, burger, local, filipino.",
+  "phone": "+63 906 237 3834"
+ },
+ {
+  "id": "osm-n12740656301",
+  "name": "Coco Rico",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.165698,
+  "lng": 123.484801,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n8064751469",
+  "name": "Commercial Building 1",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.275638,
+  "lng": 123.647048,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n8064751468",
+  "name": "Commercial Building 2",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.275731,
+  "lng": 123.646989,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3822043641",
+  "name": "Cortes Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.212417,
+  "lng": 123.514525,
+  "town": "Siquijor",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3250037675",
+  "name": "D'Barkads Food Haus",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.173429,
+  "lng": 123.476236,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4693184792",
+  "name": "Dagsa",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.173192,
+  "lng": 123.476226,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11747196170",
+  "name": "Daisy Food House",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.166065,
+  "lng": 123.661955,
+  "town": "Maria",
+  "near": true,
+  "desc": "Cuisine: coffee shop, filipino, noodles, pasta, pizza."
+ },
+ {
+  "id": "osm-n5119779836",
+  "name": "Dalahikan grill masters",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.164432,
+  "lng": 123.486398,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3874303667",
+  "name": "Das Traum Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.216392,
+  "lng": 123.513464,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4505484289",
+  "name": "Development Bank of the Philippines",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.214766,
+  "lng": 123.513117,
+  "town": "Siquijor",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5126347822",
+  "name": "Divine Providence Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.196643,
+  "lng": 123.655632,
+  "town": "Maria",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6347022886",
+  "name": "Dolce Amore",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.178506,
+  "lng": 123.470803,
+  "town": "San Juan",
+  "near": false,
+  "desc": "Cuisine: italian."
+ },
+ {
+  "id": "osm-n7136988027",
+  "name": "Dream star hostel and restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.181376,
+  "lng": 123.462748,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: oriental, international.",
+  "hours": "Mo-Su 07:00-23:00",
+  "phone": "09559646175"
+ },
+ {
+  "id": "osm-n5123170922",
+  "name": "Dui marketing",
+  "cats": [
+   "stores"
+  ],
+  "lat": 9.212819,
+  "lng": 123.514903,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4544627390",
+  "name": "E and R Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.213035,
+  "lng": 123.514579,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w1125050711",
+  "name": "Eagle's Nest",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.28141,
+  "lng": 123.615128,
+  "town": "Larena",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-w769548249",
+  "name": "EcoOil",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.120266,
+  "lng": 123.574889,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5123166322",
+  "name": "EMJ's burgers and bakery",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.185026,
+  "lng": 123.464611,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3957623915",
+  "name": "Emwin's Store",
+  "cats": [
+   "stores"
+  ],
+  "lat": 9.213898,
+  "lng": 123.513763,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w1442068723",
+  "name": "Enrique Villanueva Rural Health Unit",
+  "cats": [
+   "health"
+  ],
+  "lat": 9.275482,
+  "lng": 123.646715,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6648421685",
+  "name": "Fidy's Bibingka",
+  "cats": [
+   "local",
+   "food",
+   "desserts"
+  ],
+  "lat": 9.179855,
+  "lng": 123.659007,
+  "town": "Maria",
+  "near": true,
+  "desc": "Bibingka, the classic Filipino rice cake."
+ },
+ {
+  "id": "osm-w711565548",
+  "name": "First Consolidated Bank - Lazi Branch",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.12521,
+  "lng": 123.635937,
+  "town": "Lazi",
+  "near": false,
+  "desc": "",
+  "hours": "Mo-Sa 08:00-17:00"
+ },
+ {
+  "id": "osm-n5126350129",
+  "name": "First Consolidated Bank ATM",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.196537,
+  "lng": 123.654603,
+  "town": "Maria",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n8064751472",
+  "name": "Fish Landing",
+  "cats": [
+   "local"
+  ],
+  "lat": 9.275217,
+  "lng": 123.648392,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": "Fresh catch straight from local boats."
+ },
+ {
+  "id": "osm-w332102991",
+  "name": "Fishmarket",
+  "cats": [
+   "local"
+  ],
+  "lat": 9.23558,
+  "lng": 123.568408,
+  "town": "Larena",
+  "near": true,
+  "desc": "Fresh catch straight from local boats."
+ },
+ {
+  "id": "osm-n4348506190",
+  "name": "Fuego Cantina & Grill Restobar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.141809,
+  "lng": 123.512718,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4711657989",
+  "name": "Ga-ay",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.164499,
+  "lng": 123.486072,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4578574290",
+  "name": "Garden Cocktail Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.143579,
+  "lng": 123.509215,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w105250313",
+  "name": "Get Wrecked Beach & Sports Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.157835,
+  "lng": 123.493145,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: burger, chicken, american, sandwich, fish and chips, seafood."
+ },
+ {
+  "id": "osm-n10689645627",
+  "name": "Giosh Cafe and Food Haus",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.138005,
+  "lng": 123.626099,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n13797181704",
+  "name": "Habagat hideaway Bar & Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.161139,
+  "lng": 123.489479,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4999425721",
+  "name": "HAPPYTANAN SNACK & SOUVENIR",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.127427,
+  "lng": 123.612873,
+  "town": "Lazi",
+  "near": true,
+  "desc": "Cuisine: filipino."
+ },
+ {
+  "id": "osm-n6469538885",
+  "name": "Ice cream shop",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.21579,
+  "lng": 123.515134,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6359844585",
+  "name": "Island Casitas",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.160826,
+  "lng": 123.489981,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n7045928985",
+  "name": "Island Vibes",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.175287,
+  "lng": 123.47405,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-w616128973",
+  "name": "J. Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.248939,
+  "lng": 123.590183,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w706527251",
+  "name": "JAC's Gas Station",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.126106,
+  "lng": 123.632753,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w710643384",
+  "name": "Jeireen's Bakeshop",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.124886,
+  "lng": 123.635737,
+  "town": "Lazi",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-w711565543",
+  "name": "Jenoshanise",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.124689,
+  "lng": 123.635458,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5604256322",
+  "name": "Jo’S Chicken Ranch",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.248754,
+  "lng": 123.590833,
+  "town": "Larena",
+  "near": true,
+  "desc": "Cuisine: asian, fish, barbecue, chicken, noodles."
+ },
+ {
+  "id": "osm-n3822512643",
+  "name": "Joan's Native Delicacies",
+  "cats": [
+   "local",
+   "food"
+  ],
+  "lat": 9.209933,
+  "lng": 123.642747,
+  "town": "Maria",
+  "near": false,
+  "desc": "Native delicacies, the sweet rice cakes Filipinos call kakanin."
+ },
+ {
+  "id": "osm-n3874303662",
+  "name": "Joel's Lechon Manok",
+  "cats": [
+   "local",
+   "food"
+  ],
+  "lat": 9.21456,
+  "lng": 123.513417,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "Lechon manok: Filipino-style spit-roasted chicken."
+ },
+ {
+  "id": "osm-w750355141",
+  "name": "Jollibee",
+  "cats": [
+   "fastfood"
+  ],
+  "lat": 9.212795,
+  "lng": 123.515188,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "Fast-food chain."
+ },
+ {
+  "id": "osm-n3822043640",
+  "name": "Julie's",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.212573,
+  "lng": 123.514896,
+  "town": "Siquijor",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n7099206648",
+  "name": "Julie's",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.125986,
+  "lng": 123.635624,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w332102989",
+  "name": "Julie's",
+  "cats": [
+   "coffee",
+   "desserts"
+  ],
+  "lat": 9.247457,
+  "lng": 123.591492,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n13021935401",
+  "name": "Jungle KingDomes Cafe and Bar",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.161892,
+  "lng": 123.507864,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n14408303247",
+  "name": "K Sip Lounge",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.163697,
+  "lng": 123.486775,
+  "town": "San Juan",
+  "near": false,
+  "desc": "Cuisine: coffee shop.",
+  "hours": "24/7",
+  "phone": "+63 962 565 0876"
+ },
+ {
+  "id": "osm-n5342721322",
+  "name": "Kanheron",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.222755,
+  "lng": 123.555246,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5676872680",
+  "name": "Karaoke (KTV)",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.157259,
+  "lng": 123.493759,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6737892172",
+  "name": "Krisha Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.126135,
+  "lng": 123.635271,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11273436970",
+  "name": "Kylie & Shaun’s restobar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.140294,
+  "lng": 123.625929,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5589897822",
+  "name": "Lacosta",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.28375,
+  "lng": 123.596764,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6307671987",
+  "name": "Laguerta Kuzina",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.162761,
+  "lng": 123.664086,
+  "town": "Maria",
+  "near": true,
+  "desc": "",
+  "phone": "+63 917 202 6720"
+ },
+ {
+  "id": "osm-n13282873701",
+  "name": "Lambojon Terraces La Canopée",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.176742,
+  "lng": 123.524199,
+  "town": "Siquijor",
+  "near": false,
+  "desc": "",
+  "hours": "Fr-Sa 06:00-22:00; Su-Th 06:00-20:00",
+  "phone": "+63 965 976 7486"
+ },
+ {
+  "id": "osm-n616296947",
+  "name": "Landbank",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.247589,
+  "lng": 123.591048,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5676872695",
+  "name": "Landbank ATM",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.158379,
+  "lng": 123.493495,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n9325220491",
+  "name": "Larena Port",
+  "cats": [
+   "ports"
+  ],
+  "lat": 9.251288,
+  "lng": 123.590423,
+  "town": "Larena",
+  "near": true,
+  "desc": "Ferry port. Tricycles usually wait outside for rides around the island."
+ },
+ {
+  "id": "osm-w611791385",
+  "name": "Larena Public Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.247553,
+  "lng": 123.590656,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w760680049",
+  "name": "Larena Triad Restaurant & Bakeshop",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.239274,
+  "lng": 123.583762,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n10981615186",
+  "name": "Larich Korean Grill House",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.156009,
+  "lng": 123.495505,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w767428014",
+  "name": "Lazage Refilling Station",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.128012,
+  "lng": 123.646648,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w684490171",
+  "name": "Lazi Medicare Community Hospital",
+  "cats": [
+   "health"
+  ],
+  "lat": 9.137382,
+  "lng": 123.657066,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11607120192",
+  "name": "Lazi Port",
+  "cats": [
+   "ports"
+  ],
+  "lat": 9.122571,
+  "lng": 123.638221,
+  "town": "Lazi",
+  "near": true,
+  "desc": "Ferry port. Tricycles usually wait outside for rides around the island."
+ },
+ {
+  "id": "osm-w717902066",
+  "name": "Lazi Primary Care Facility",
+  "cats": [
+   "health"
+  ],
+  "lat": 9.12723,
+  "lng": 123.634501,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w785008341",
+  "name": "Lazi Public Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.126079,
+  "lng": 123.636142,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6737750581",
+  "name": "LCCJ Eatery",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.125643,
+  "lng": 123.635346,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5114368522",
+  "name": "Legends",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.131494,
+  "lng": 123.529006,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5646709121",
+  "name": "Luca Loko",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.154375,
+  "lng": 123.497232,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: italian, filipino, breakfast, chicken, coffee shop, international.",
+  "hours": "Mo-Su 10:00-24:00"
+ },
+ {
+  "id": "osm-w1097278036",
+  "name": "Luzong Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.167197,
+  "lng": 123.573235,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5123194322",
+  "name": "M's Place",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.213048,
+  "lng": 123.515059,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w711565562",
+  "name": "Mac Moloys Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.125342,
+  "lng": 123.634931,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n13607525501",
+  "name": "Mai Tai Beach Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.172183,
+  "lng": 123.476209,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: burger, curry, fish, fish and chips."
+ },
+ {
+  "id": "osm-n4740839521",
+  "name": "Marco Polo Pasta & Pizza",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.156052,
+  "lng": 123.495166,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: pasta.",
+  "hours": "Mo-Su 09:00-00:00"
+ },
+ {
+  "id": "osm-n5869864801",
+  "name": "Marelle's Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.145543,
+  "lng": 123.50819,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: burger, filipino, pasta, breakfast.",
+  "hours": "Mo-Su 10:00-22:00"
+ },
+ {
+  "id": "osm-w611791344",
+  "name": "Maria Public Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.196323,
+  "lng": 123.655673,
+  "town": "Maria",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w595776284",
+  "name": "Mediterrano Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.159055,
+  "lng": 123.492164,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3380494583",
+  "name": "Metrobank",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.212765,
+  "lng": 123.514822,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5568738321",
+  "name": "Molmol Pizzeria",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.24818,
+  "lng": 123.59184,
+  "town": "Larena",
+  "near": true,
+  "desc": "Cuisine: italian pizza.",
+  "hours": "Mo-Su 10:30-21:00",
+  "phone": "+63 905 401 8343"
+ },
+ {
+  "id": "osm-n5294706521",
+  "name": "Monkey Business",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.172847,
+  "lng": 123.476335,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12606557101",
+  "name": "Mr Crepe",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.15782,
+  "lng": 123.494302,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11740663569",
+  "name": "MRB Drugcenter",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.247523,
+  "lng": 123.591299,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12617628594",
+  "name": "Nakabalo Guesthouse & Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.153314,
+  "lng": 123.509214,
+  "town": "San Juan",
+  "near": false,
+  "desc": "Cuisine: italian, french, european, filipino.",
+  "phone": "+639984495533"
+ },
+ {
+  "id": "osm-n5507894141",
+  "name": "Napoli Caffé",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.15618,
+  "lng": 123.495235,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: coffee shop, ice cream."
+ },
+ {
+  "id": "osm-n6737750576",
+  "name": "Noy-Noy's Eatery",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.125361,
+  "lng": 123.63571,
+  "town": "Lazi",
+  "near": true,
+  "desc": "Cuisine: regional.",
+  "hours": "Mo-Su 09:00-18:00"
+ },
+ {
+  "id": "osm-n6737750579",
+  "name": "Nyken's Store",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.125442,
+  "lng": 123.635466,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12662084601",
+  "name": "OceanBowls",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.185771,
+  "lng": 123.465295,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: coffee shop.",
+  "hours": "Sa-Th 11:00-21:00"
+ },
+ {
+  "id": "osm-n5641669221",
+  "name": "Oceanlife restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.198226,
+  "lng": 123.462424,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3830502817",
+  "name": "Park 'N Go Bake Shop",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.247514,
+  "lng": 123.590927,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6737750583",
+  "name": "Park n' Go",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.125932,
+  "lng": 123.635155,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w595691886",
+  "name": "Petron",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.211981,
+  "lng": 123.514282,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w745538284",
+  "name": "Petron",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.197557,
+  "lng": 123.653727,
+  "town": "Maria",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w745538290",
+  "name": "Petron",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.242353,
+  "lng": 123.578429,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w745538309",
+  "name": "Petron",
+  "cats": [
+   "gas"
+  ],
+  "lat": 9.158244,
+  "lng": 123.493766,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n616296945",
+  "name": "PNB",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.247279,
+  "lng": 123.590856,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11539837769",
+  "name": "Premium Bakehous",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.158416,
+  "lng": 123.493991,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n10250898009",
+  "name": "Prince ATM",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.250198,
+  "lng": 123.592525,
+  "town": "Larena",
+  "near": true,
+  "desc": "",
+  "hours": "24/7"
+ },
+ {
+  "id": "osm-w547595455",
+  "name": "Public Market Building № 2",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.213536,
+  "lng": 123.51331,
+  "town": "Siquijor",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n8064751470",
+  "name": "Public Market Stall",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.275386,
+  "lng": 123.648078,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4905810521",
+  "name": "Rastaman Grill",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.155883,
+  "lng": 123.495728,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5632222321",
+  "name": "Rastaman Grill",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.115507,
+  "lng": 123.561075,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w746541812",
+  "name": "Rea’s Kitchenette",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.144803,
+  "lng": 123.509721,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: regional."
+ },
+ {
+  "id": "osm-n6307682685",
+  "name": "Republika",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.149138,
+  "lng": 123.502192,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: burger, filipino."
+ },
+ {
+  "id": "osm-n3830502816",
+  "name": "Richie Bake Shop",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.247591,
+  "lng": 123.591198,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5114893822",
+  "name": "Roch Cuisine",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.16556,
+  "lng": 123.484902,
+  "town": "San Juan",
+  "near": false,
+  "desc": "Cuisine: asian, mexican, regional."
+ },
+ {
+  "id": "osm-n7090485487",
+  "name": "Rogelio's Beach Bar and Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.16187,
+  "lng": 123.48867,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: international."
+ },
+ {
+  "id": "osm-n6737750577",
+  "name": "Rone Express",
+  "cats": [
+   "stores"
+  ],
+  "lat": 9.125173,
+  "lng": 123.635633,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5647087632",
+  "name": "Rooftop Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.166613,
+  "lng": 123.483715,
+  "town": "San Juan",
+  "near": true,
+  "desc": "",
+  "hours": "Mo-Su 08:00-23:00"
+ },
+ {
+  "id": "osm-n10264491706",
+  "name": "RumBar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.164123,
+  "lng": 123.486452,
+  "town": "San Juan",
+  "near": true,
+  "desc": "",
+  "hours": "Mo-Su 16:00-00:00",
+  "phone": "+63 35 542 6180"
+ },
+ {
+  "id": "osm-n6026493785",
+  "name": "Saki",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.209065,
+  "lng": 123.563414,
+  "town": "Larena",
+  "near": true,
+  "desc": "Cuisine: japanese, filipino.",
+  "hours": "Mo-Su 08:00-20:00"
+ },
+ {
+  "id": "osm-n6188930286",
+  "name": "Salamandas",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.14174,
+  "lng": 123.511023,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-w1036432734",
+  "name": "San Juan Public Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.15734,
+  "lng": 123.493716,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n8076353731",
+  "name": "Santa Barbara Cooperative",
+  "cats": [
+   "atm"
+  ],
+  "lat": 9.275839,
+  "lng": 123.646562,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3822043644",
+  "name": "Save 'N Earn",
+  "cats": [
+   "stores"
+  ],
+  "lat": 9.21294,
+  "lng": 123.514395,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11932115569",
+  "name": "Shaka",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.160904,
+  "lng": 123.48983,
+  "town": "San Juan",
+  "near": true,
+  "desc": "",
+  "hours": "Mo-Su 07:00-19:00"
+ },
+ {
+  "id": "osm-n3830505496",
+  "name": "Shakes and Burgers",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.247077,
+  "lng": 123.591069,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5116434823",
+  "name": "Shannels bakery",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.126121,
+  "lng": 123.635053,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6737788186",
+  "name": "Sierras Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.12602,
+  "lng": 123.63567,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n268430782",
+  "name": "Siquijor Port",
+  "cats": [
+   "ports"
+  ],
+  "lat": 9.21891,
+  "lng": 123.512044,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "Ferry port. Tricycles usually wait outside for rides around the island."
+ },
+ {
+  "id": "osm-w900658916",
+  "name": "Siquijor Provincial Hospital",
+  "cats": [
+   "health"
+  ],
+  "lat": 9.205925,
+  "lng": 123.48451,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "",
+  "phone": "+63 353442012"
+ },
+ {
+  "id": "osm-w750354990",
+  "name": "Siquijor Rural Health Unit",
+  "cats": [
+   "health"
+  ],
+  "lat": 9.21414,
+  "lng": 123.514626,
+  "town": "Siquijor",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n6417377186",
+  "name": "Sofing rusina",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.273627,
+  "lng": 123.598292,
+  "town": "Larena",
+  "near": true,
+  "desc": "Cuisine: filipino, asian.",
+  "hours": "Mo-Su 08:00-20:00"
+ },
+ {
+  "id": "osm-n3874305267",
+  "name": "Sr Pedro's Lechon Manok",
+  "cats": [
+   "local",
+   "food"
+  ],
+  "lat": 9.215758,
+  "lng": 123.5141,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "Lechon manok: Filipino-style spit-roasted chicken."
+ },
+ {
+  "id": "osm-n3822043645",
+  "name": "St. Francis Bakeshop",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.213576,
+  "lng": 123.513906,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5507913317",
+  "name": "Store behind Petron",
+  "cats": [
+   "stores"
+  ],
+  "lat": 9.158204,
+  "lng": 123.49372,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4578574492",
+  "name": "Sunset Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.143766,
+  "lng": 123.508748,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n5118895721",
+  "name": "Sweet Sensations",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.247329,
+  "lng": 123.592044,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n10313813009",
+  "name": "Tagbalayon Lodging House",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.144695,
+  "lng": 123.509753,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n13703482783",
+  "name": "Tambayanan",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.140392,
+  "lng": 123.514441,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12662074301",
+  "name": "Tambisan Port",
+  "cats": [
+   "ports"
+  ],
+  "lat": 9.193177,
+  "lng": 123.452109,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Ferry port. Tricycles usually wait outside for rides around the island."
+ },
+ {
+  "id": "osm-n7247473085",
+  "name": "Tawhay",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.161735,
+  "lng": 123.489296,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: regional, american, italian."
+ },
+ {
+  "id": "osm-n8008111685",
+  "name": "Tawhay Cafe",
+  "cats": [
+   "coffee"
+  ],
+  "lat": 9.161669,
+  "lng": 123.489158,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3822043647",
+  "name": "TGP",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.213199,
+  "lng": 123.513329,
+  "town": "Siquijor",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3830502812",
+  "name": "TGP",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.247184,
+  "lng": 123.591065,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3822043650",
+  "name": "The Big Belly Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.215812,
+  "lng": 123.514066,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n11740663469",
+  "name": "Three Brothers Pharmacy",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.247514,
+  "lng": 123.591167,
+  "town": "Larena",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12894228277",
+  "name": "Tipsy Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.167011,
+  "lng": 123.483754,
+  "town": "San Juan",
+  "near": false,
+  "desc": ""
+ },
+ {
+  "id": "osm-n3072976852",
+  "name": "Treasure Island",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.171938,
+  "lng": 123.47748,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12662171001",
+  "name": "Tugkaran Food Stuffs",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.14763,
+  "lng": 123.504981,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Cuisine: filipino.",
+  "hours": "Mo-Su 06:00-19:00",
+  "phone": "+63 927 597 8251"
+ },
+ {
+  "id": "osm-n5040606222",
+  "name": "Twenty4 Burger Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.126245,
+  "lng": 123.634992,
+  "town": "Lazi",
+  "near": true,
+  "desc": "Cuisine: burger, breakfast."
+ },
+ {
+  "id": "osm-n4552079797",
+  "name": "U.story",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.130915,
+  "lng": 123.529317,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n8064751471",
+  "name": "Wet Market",
+  "cats": [
+   "markets"
+  ],
+  "lat": 9.275385,
+  "lng": 123.64837,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4574870492",
+  "name": "White Food Court & Mini Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.147246,
+  "lng": 123.506005,
+  "town": "San Juan",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12662169901",
+  "name": "WNT‘S Food Hub",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.213838,
+  "lng": 123.505238,
+  "town": "Siquijor",
+  "near": true,
+  "desc": "Cuisine: breakfast, filipino, seafood.",
+  "hours": "Mo-Su 07:00-19:00"
+ },
+ {
+  "id": "osm-n7099206645",
+  "name": "XYCAINE Drugstore",
+  "cats": [
+   "pharmacy"
+  ],
+  "lat": 9.126005,
+  "lng": 123.63534,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n12019722748",
+  "name": "Y-Road Restaurant",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.131758,
+  "lng": 123.629996,
+  "town": "Lazi",
+  "near": true,
+  "desc": ""
+ },
+ {
+  "id": "osm-n4804753922",
+  "name": "Yellow Bread Bakeshoppe",
+  "cats": [
+   "desserts"
+  ],
+  "lat": 9.216271,
+  "lng": 123.51349,
+  "town": "Siquijor",
+  "near": true,
+  "desc": ""
+ }
+]

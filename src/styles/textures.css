@@ -1,0 +1,132 @@
+/* Canva-style surfaces: grain, sand speckles, water ripples, palm fronds (painted by textures.js). */
+:root {
+  --cloud: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'%3E%3Cpath d='M34 92C14 92 6 76 16 64C8 46 26 32 44 40C48 18 80 8 98 26C110 10 142 12 150 36C170 30 192 46 186 66C198 74 192 92 176 92Z'/%3E%3C/svg%3E");
+}
+
+/* Bands and seams share one texture variable so the wave edge matches the field below it. */
+.band, .layer { background-color: var(--band); background-image: var(--band-tex, none); }
+.band::before, .layer::before { background-color: var(--band); background-image: var(--band-tex, none); }
+.has-textures .band--sand, .has-textures .band--dune, .has-textures .layer--sand { --band-tex: var(--tex-sand), var(--tex-grain); }
+.has-textures .band--sea, .has-textures .layer--sea { --band-tex: var(--tex-water), var(--tex-grain); }
+.has-textures .band--coconut, .has-textures .layer--coconut { --band-tex: var(--tex-fronds), var(--tex-grain); }
+.has-textures .band--terra, .has-textures .band--shell, .has-textures .layer--sky, .has-textures .layer--fire { --band-tex: var(--tex-grain); }
+
+/* Hero sea: textured water, white crests, speckled sand. */
+.has-textures .wave:not(.wave--crest) { background-image: var(--tex-water), var(--tex-grain); }
+.has-textures .wave--sand:not(.wave--crest) { background-image: var(--tex-sand), var(--tex-grain); }
+.wave--crest { --c: rgb(255 255 255 / 0.78); translate: 0 -4px; }
+
+/* Sky: paper grain over the gradient. */
+.sky::after { content: ''; position: absolute; inset: 0; background: var(--tex-grain); opacity: 0.7; pointer-events: none; }
+
+/* Sun: rotating rays, halftone shading, grain. */
+.has-textures .sky__sun {
+  isolation: isolate;
+  box-shadow: none;
+  background: var(--tex-grain), radial-gradient(circle at 40% 38%, #fff3b8 0%, var(--sun) 50%, var(--sun-deep) 100%);
+}
+.has-textures .sky__sun::before {
+  content: ''; position: absolute; inset: -42%; z-index: -1; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgb(255 201 60 / 0.55) 0deg 5deg, transparent 5deg 15deg);
+  -webkit-mask: radial-gradient(circle, transparent 0 44%, #000 46% 60%, transparent 70%);
+  mask: radial-gradient(circle, transparent 0 44%, #000 46% 60%, transparent 70%);
+  animation: spin 70s linear infinite;
+}
+.has-textures .sky__sun::after, .has-textures .intro__sun::after {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(circle, rgb(196 96 8 / 0.5) 1.3px, transparent 1.9px) 0 0 / 8px 8px;
+  -webkit-mask: radial-gradient(circle at 76% 80%, #000 0 26%, transparent 62%);
+  mask: radial-gradient(circle at 76% 80%, #000 0 26%, transparent 62%);
+}
+.has-textures .intro__sun { background: var(--tex-grain), radial-gradient(circle at 40% 38%, #fff3b8 0%, var(--sun) 45%, var(--sun-deep) 100%); }
+.has-textures .intro__sun::after { background-size: 12px 12px; background-image: radial-gradient(circle, rgb(196 96 8 / 0.45) 2px, transparent 2.8px); }
+
+/* Clouds: puffy shapes with soft shading and grain. */
+.has-textures .sky__cloud {
+  height: auto; aspect-ratio: 2 / 1; border-radius: 0; filter: none;
+  background: var(--tex-grain), linear-gradient(180deg, #ffffff 42%, #d4e9f7 100%);
+  -webkit-mask: var(--cloud) center / 100% 100% no-repeat;
+  mask: var(--cloud) center / 100% 100% no-repeat;
+}
+.has-textures .sky__cloud::before, .has-textures .sky__cloud::after { display: none; }
+.has-textures .sky__cloud--a { width: 230px; }
+.has-textures .sky__cloud--b { width: 170px; }
+
+/* ---------- Intro additions ---------- */
+.intro__sky::after { content: ''; position: absolute; inset: 0; background: var(--tex-grain); opacity: 0.8; pointer-events: none; }
+.intro__rays {
+  --s: min(118vmin, 980px);
+  position: absolute; left: 50%; top: 50%; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  pointer-events: none;
+}
+.intro__rays::before {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgb(255 255 255 / 0.3) 0deg 6deg, transparent 6deg 18deg);
+  -webkit-mask: radial-gradient(circle, transparent 0 20%, #000 28%, transparent 70%);
+  mask: radial-gradient(circle, transparent 0 20%, #000 28%, transparent 70%);
+  animation: spin 50s linear infinite;
+}
+.intro__sun { isolation: isolate; }
+.intro__resort { position: relative; margin-top: -0.4em; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.3rem, 4.2vw, 2.6rem); letter-spacing: 0.42em; text-indent: 0.42em; text-transform: uppercase; color: var(--sea-ink); }
+.intro__status { position: absolute; left: 0; right: 0; bottom: 16vh; text-align: center; font-weight: 700; color: var(--sea-ink); opacity: 0; }
+.intro__foam, .intro__tide { z-index: 2; }
+.intro__skip { z-index: 3; }
+
+/* ---------- 3D trip ---------- */
+.trip { position: absolute; inset: 0; z-index: 1; opacity: 0; background: #9fd3ef; }
+.trip canvas { position: absolute; inset: 0; display: block; width: 100% !important; height: 100% !important; }
+.trip__caption {
+  position: absolute; left: clamp(1rem, 4vw, 3rem); bottom: clamp(4.6rem, 11vh, 6.5rem); margin: 0;
+  display: inline-flex; align-items: center; gap: 0.7rem; padding: 0.55rem 1.3rem 0.55rem 0.55rem; border-radius: 99px;
+  background: rgb(255 247 232 / 0.94); color: var(--ink); font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em;
+  font-size: clamp(1.15rem, 0.9rem + 1.3vw, 1.9rem); box-shadow: 0 20px 40px -18px rgb(10 61 94 / 0.6); opacity: 0;
+}
+.trip__icon { display: grid; place-items: center; width: 2.3em; height: 2.3em; border-radius: 50%; background: var(--sun); color: var(--ink); }
+.trip__icon svg { width: 1.15em; height: 1.15em; }
+.trip__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: rgb(255 255 255 / 0.3); }
+.trip__bar span { display: block; height: 100%; background: var(--sun); transform-origin: left; transform: scaleX(0); }
+
+/* ---------- Replay ---------- */
+.replay {
+  display: inline-flex; align-items: center; gap: 0.5rem; margin-top: var(--space-m); padding: 0.35rem 0; border: 0; background: none;
+  color: var(--sea-ink); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.25em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); transition: text-decoration-color 0.3s, gap 0.35s var(--ease-bounce);
+}
+.replay:hover { gap: 0.75rem; text-decoration-color: currentColor; }
+.replay svg { transition: transform 0.5s var(--ease-bounce); }
+.replay:hover svg { transform: translateX(3px) rotate(-8deg); }
+.replay--light { margin: 0; color: var(--cream); }
+.replay[hidden] { display: none; }
+.footer__legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; }
+
+/* ---------- Gallery captions: readable labels ---------- */
+.shot span {
+  justify-self: start; display: inline-flex; align-items: center; padding: 0.45rem 0.9rem; border-radius: 99px;
+  background: #ffffff; color: var(--ink); font-weight: 700; font-size: var(--step-0); line-height: 1.25;
+  box-shadow: 0 8px 16px -10px rgb(10 61 94 / 0.55); rotate: calc(var(--r, -1.5deg) * 0.6);
+}
+
+/* ---------- Island section CTA ---------- */
+.layer__cta { margin-top: var(--space-l); }
+
+/* ---------- Explore teaser ---------- */
+.explore { padding-block: var(--space-2xl); }
+.explore__grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl); align-items: center; }
+.explore .lede { margin-block: var(--space-m) var(--space-l); opacity: 0.92; }
+.explore__picks { position: relative; padding: 0.6rem 1.4rem; border-radius: 20px; background: var(--cream); color: var(--ink); box-shadow: 0 30px 60px -30px rgb(10 61 94 / 0.8); rotate: 1.2deg; }
+.explore__picks::before, .explore__picks::after { content: ''; position: absolute; top: 50%; width: 26px; height: 26px; margin-top: -13px; border-radius: 50%; background: var(--sea); }
+.explore__picks::before { left: -13px; }
+.explore__picks::after { right: -13px; }
+.explore__picks li + li { border-top: 2px dashed #e3cfa9; }
+.explore__picks a { display: grid; grid-template-columns: auto 1fr auto; gap: 0.9rem; align-items: center; padding: 1rem 0; text-decoration: none; }
+.explore__picks a:hover strong { text-decoration: underline; text-underline-offset: 0.2em; }
+.explore__picks a:hover .explore__go { transform: translateX(4px); background: var(--sun); }
+.explore__icon { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: 50%; background: var(--c); color: #fff; }
+.explore__picks strong { display: block; font-family: var(--font-display); font-size: var(--step-1); line-height: 1.15; }
+.explore__picks small { display: block; color: var(--ink-soft); font-weight: 600; font-size: var(--step--1); font-variant-numeric: tabular-nums; }
+.explore__go { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--sand-pale); transition: transform 0.4s var(--ease-bounce), background-color 0.3s; }
+
+@media (max-width: 960px) {
+  .explore__grid { grid-template-columns: 1fr; }
+  .explore__picks { rotate: 0deg; }
+}

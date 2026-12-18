@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Siquijor Island Guide · RLD Resort</title>
+  <meta name="description" content="RLD Resort's map of Siquijor: waterfalls, beaches, sunset spots, food, and essentials like markets, pharmacies, ATMs, and ports, with directions from the resort or from where you are." />
+  <meta name="theme-color" content="#5fb8e8" />
+  <meta property="og:title" content="Siquijor Island Guide · RLD Resort" />
+  <meta property="og:description" content="Waterfalls, beaches, sunsets, food, and the practical stuff, mapped by RLD Resort." />
+  <meta property="og:image" content="https://rldresort.siquijor.workers.dev/images/Resort-main.jpg" />
+  <link rel="icon" href="images/Resort-main-logo.jpg" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="guide-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky" aria-hidden="true">
+    <div class="sky__sun"></div>
+    <div class="sky__cloud sky__cloud--a"></div>
+    <div class="sky__cloud sky__cloud--b"></div>
+  </div>
+
+  <header class="nav" data-nav>
+    <a class="nav__brand" href="index.html" aria-label="RLD Resort home">
+      <img src="images/Resort-main-logo.jpg" alt="" width="44" height="44" />
+      <span><strong>RLD Resort</strong><small>Polangyuta, Siquijor</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html#island">Island</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#stay">Rooms</a>
+      <a href="index.html#celebrate">Events</a>
+      <a href="index.html#location">Location</a>
+      <a href="guide.html" aria-current="page">Island guide</a>
+    </nav>
+    <a class="btn btn--sun nav__cta" href="index.html#inquire">Check availability</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu__tide"></div>
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="#explorer">Island map</a>
+      <a href="#tips">Getting around</a>
+      <a href="#suggest">Suggest a spot</a>
+      <a href="index.html#stay">Rooms</a>
+      <a href="index.html#inquire">Inquire</a>
+    </nav>
+    <div class="menu__contact">
+      <a href="https://wa.me/639753769041" target="_blank" rel="noopener"><i data-lucide="message-circle"></i> WhatsApp</a>
+      <a href="tel:+639753769041"><i data-lucide="phone"></i> Call</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="ghero" aria-labelledby="guide-title">
+      <div class="wrap ghero__inner">
+        <h1 class="ghero__title" id="guide-title" data-ghero>Siquijor Island Guide</h1>
+        <p class="ghero__lede" data-ghero>
+          Waterfalls, beaches, sunset spots, places to eat, and the practical stuff: markets, pharmacies, ATMs, and where to catch a tricycle. Tap any place for directions from RLD Resort or from where you are.
+        </p>
+        <div class="ghero__actions" data-ghero>
+          <a class="btn btn--sun btn--lg" href="#explorer">Open the map <i data-lucide="map"></i></a>
+          <a class="btn btn--ghost btn--lg" href="#suggest">Suggest a spot</a>
+        </div>
+        <ul class="ghero__stats" data-ghero>
+          <li><strong data-stat="picks">0</strong><span>RLD picks</span></li>
+          <li><strong data-stat="all">0</strong><span>places mapped</span></li>
+          <li><strong data-stat="towns">6</strong><span>towns</span></li>
+        </ul>
+        <figure class="ghero__island" data-island-map></figure>
+      </div>
+      <div class="hero__sea" aria-hidden="true">
+        <div class="wave wave--1"></div>
+        <div class="wave wave--2 wave--crest"></div>
+        <div class="wave wave--2"></div>
+        <div class="wave wave--3 wave--crest"></div>
+        <div class="wave wave--3"></div>
+        <div class="wave wave--sand wave--crest"></div>
+        <div class="wave wave--sand"></div>
+      </div>
+    </section>
+
+    <section class="explorer band band--sand" id="explorer" aria-labelledby="explorer-title">
+      <h2 class="visually-hidden" id="explorer-title">Island map and places</h2>
+      <div class="explorer__panel">
+        <div class="explorer__controls">
+          <div class="seg" role="tablist" aria-label="What are you looking for?" data-groups></div>
+          <div class="chips" role="group" aria-label="Categories" data-chips></div>
+          <label class="search">
+            <i data-lucide="search"></i>
+            <span class="visually-hidden">Search places or towns</span>
+            <input type="search" placeholder="Search places or towns" autocomplete="off" data-search />
+          </label>
+          <div class="origin">
+            <span class="origin__label">Directions from</span>
+            <div class="seg seg--small" role="group" aria-label="Directions start point">
+              <button type="button" aria-pressed="true" data-origin="rld"><i data-lucide="tree-palm"></i> RLD Resort</button>
+              <button type="button" aria-pressed="false" data-origin="me"><i data-lucide="locate-fixed"></i> My location</button>
+            </div>
+          </div>
+          <p class="origin__status" role="status" aria-live="polite" data-origin-status></p>
+        </div>
+        <div class="explorer__summary">
+          <p class="explorer__count" aria-live="polite" data-count></p>
+          <p class="explorer__note" data-note></p>
+        </div>
+        <ol class="places" data-places data-lenis-prevent></ol>
+      </div>
+      <div class="explorer__map">
+        <div class="map" id="map" role="region" aria-label="Map of Siquijor Island"></div>
+        <button class="map__reset" type="button" data-map-reset><i data-lucide="compass"></i> Whole island</button>
+        <p class="map__hint" data-map-hint>Click the map to zoom with your scroll wheel</p>
+        <p class="map__pickhint" hidden data-pick-hint><i data-lucide="map-pin-plus"></i> Tap the map where your spot is</p>
+      </div>
+    </section>
+
+    <section class="tips band band--sea" id="tips" aria-labelledby="tips-title">
+      <div class="wrap tips__grid">
+        <div>
+          <h2 class="h2" id="tips-title" data-split>Getting around, the easy way.</h2>
+          <p class="lede">A few things the RLD team tells every guest before they head out.</p>
+        </div>
+        <ul class="tips__list">
+          <li><i data-lucide="ship"></i><div><h3>Arriving</h3><p>Ferries come into Siquijor Port and Larena Port. RLD Resort is a short tricycle ride from Siquijor Port.</p></div></li>
+          <li><i data-lucide="bike"></i><div><h3>Getting around</h3><p>Tricycles wait at the ports and public markets, so agree on the fare before you ride. Many visitors rent a motorbike to loop the coastal road.</p></div></li>
+          <li><i data-lucide="wallet"></i><div><h3>Cash</h3><p>Bring enough cash. ATMs are mostly in the town centers, so withdraw before a day out.</p></div></li>
+          <li><i data-lucide="clock-3"></i><div><h3>Timing</h3><p>Visit waterfalls early for quieter pools, and save the west coast for sunset.</p></div></li>
+          <li><i data-lucide="message-circle"></i><div><h3>Ask us</h3><p>Not sure where to go? Message RLD Resort on <a href="https://m.me/rld.resorts.siq" target="_blank" rel="noopener">Messenger</a> or <a href="https://wa.me/639753769041" target="_blank" rel="noopener">WhatsApp</a>.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="suggest band band--shell" id="suggest" aria-labelledby="suggest-title">
+      <div class="wrap suggest__grid">
+        <div class="suggest__copy">
+          <h2 class="h2" id="suggest-title" data-split>Know a spot we should add?</h2>
+          <p class="lede">Share a beach, café, view, or local favorite. Your name is optional. The RLD team reviews every tip and adds the good ones with details and photos.</p>
+        </div>
+        <form class="form suggest__form" data-suggest novalidate>
+          <div class="form__head">
+            <h3>Suggest a spot</h3>
+            <p><i data-lucide="shield-check"></i> Name optional</p>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Leave this field empty <input name="company" tabindex="-1" autocomplete="off" /></label></div>
+          <div class="form__grid">
+            <label class="field"><span>Place name</span><input name="place" required /><em class="field__err"></em></label>
+            <label class="field"><span>Category</span><select name="category" required data-suggest-cats><option value="">Choose one</option></select><em class="field__err"></em></label>
+            <label class="field field--full"><span>Where is it?</span><input name="area" placeholder="Town, barangay, or nearby landmark" required /><em class="field__err"></em></label>
+            <div class="field field--full pin-field">
+              <span>Map pin <small>(optional)</small></span>
+              <div class="pin-field__row">
+                <button class="btn btn--ghost btn--sm" type="button" data-pick><i data-lucide="map-pin-plus"></i> Pin it on the map</button>
+                <span class="pin-field__value" data-pick-value>No pin yet</span>
+              </div>
+            </div>
+            <label class="field field--full"><span>Why do you recommend it?</span><textarea name="why" rows="3" required></textarea><em class="field__err"></em></label>
+            <label class="field"><span>Best time to go <small>(optional)</small></span><input name="when" placeholder="e.g. sunset, weekday mornings" /></label>
+            <label class="field"><span>Your name <small>(optional)</small></span><input name="from" autocomplete="name" /></label>
+            <label class="field field--full"><span>Email or phone <small>(optional, only if you want a reply)</small></span><input name="contact" /></label>
+          </div>
+          <button class="btn btn--sun btn--lg btn--block" type="submit" data-suggest-submit>Send suggestion <i data-lucide="send"></i></button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+          <p class="form__note" data-suggest-note>Tips are reviewed by RLD Resort before anything is published.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <a class="footer__brand" href="index.html">
+        <img src="images/Resort-main-logo.jpg" alt="RLD Resort logo" width="88" height="88" loading="lazy" />
+        <span><strong>RLD Resort</strong>Polangyuta, Siquijor, Philippines. Swim, stay, and celebrate together.</span>
+      </a>
+      <nav class="footer__links" aria-label="Contact and social">
+        <a href="index.html">Home</a>
+        <a href="index.html#inquire">Inquire</a>
+        <a href="https://m.me/rld.resorts.siq" target="_blank" rel="noopener">Messenger</a>
+        <a href="https://wa.me/639753769041" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.facebook.com/rld.resorts.siq" target="_blank" rel="noopener">Facebook page</a>
+        <a href="https://maps.app.goo.gl/e8auYz2ATanAsXaa8" target="_blank" rel="noopener">RLD on Google Maps</a>
+      </nav>
+    </div>
+    <div class="footer__legal wrap">
+      <p>© <span data-year>2026</span> RLD Resort. Place data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/guide.js"></script>
+</body>
+</html>
