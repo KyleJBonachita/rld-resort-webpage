@@ -14,7 +14,7 @@
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <!-- guide:sprite -->
+  <!-- render:sprite -->
 
   <div class="sky" aria-hidden="true">
     <div class="sky__sun"></div>
@@ -101,15 +101,18 @@
         <div class="sec-head">
           <p class="kicker">Hotel surroundings</p>
           <h2 class="h2" id="nearby-title" data-split>Around RLD Resort</h2>
-          <p class="lede">Everything close to the resort in Polangyuta, from the port beach to the airports. Distances are straight-line from the resort; tap a place for directions.</p>
+          <p class="lede">The essentials, food, beaches and sights closest to the resort in Polangyuta. Distances are straight-line from RLD; tap a place for directions.</p>
+        </div>
+        <div class="tabs nearby__tabs" role="tablist" aria-label="Places around RLD" data-around-tabs>
+          <!-- render:around-tabs -->
         </div>
         <div class="nearby__grid">
-          <figure class="radar" data-radar>
-            <!-- guide:radar -->
+          <figure class="radar" data-radar data-tab="essentials">
+            <!-- render:radar -->
             <figcaption>Rings at 2, 5 and 10 km from RLD. Hover or tap a place to find it.</figcaption>
           </figure>
-          <div class="nearby__lists" data-nearby>
-            <!-- guide:nearby -->
+          <div class="nearby__panels" data-nearby>
+            <!-- render:around-panels -->
           </div>
         </div>
       </div>
@@ -120,13 +123,16 @@
         <div class="sec-head">
           <p class="kicker">Fees and tips checked December 2026</p>
           <h2 class="h2" id="spots-title" data-split>Top spots, with the details that matter</h2>
-          <p class="lede">Entrance fees, opening hours, the best time to go, and tips from recent guides and visitor reviews. Prices change, so carry small notes and confirm on the day.</p>
+          <p class="lede">Entrance fees, hours, the best time to go, Google ratings, and tips from recent guides and visitor reviews.</p>
+          <p class="pricenote"><svg class="lucide" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-ticket"/></svg> Fees are what visitors and travel guides reported in late 2026. Each town or landowner sets its own, and they can change with the season, holidays and fuel prices, so bring small notes and confirm at the gate.</p>
         </div>
-        <div class="chips spots__filters" role="group" aria-label="Show spots by type" data-spot-filters>
-          <!-- guide:spot-filters -->
+        <div class="chipbar" data-chipbar>
+          <div class="chips spots__filters" role="group" aria-label="Show spots by type" data-spot-filters>
+            <!-- render:spot-filters -->
+          </div>
         </div>
         <div class="spots__grid" data-spots>
-          <!-- guide:spots -->
+          <!-- render:spots -->
         </div>
       </div>
     </section>
@@ -139,7 +145,7 @@
           <p class="lede">Three loops that start and end at the resort, grouped by area so you ride less and swim more. Times are a suggestion; the island runs on its own clock.</p>
         </div>
         <ol class="plans__grid">
-          <!-- guide:plans -->
+          <!-- render:plans -->
         </ol>
       </div>
     </section>
@@ -149,7 +155,9 @@
       <div class="explorer__panel">
         <div class="explorer__controls">
           <div class="seg" role="tablist" aria-label="What are you looking for?" data-groups></div>
-          <div class="chips" role="group" aria-label="Categories" data-chips></div>
+          <div class="chipbar" data-chipbar>
+            <div class="chips" role="group" aria-label="Categories" data-chips></div>
+          </div>
           <label class="search">
             <i data-lucide="search"></i>
             <span class="visually-hidden">Search places or towns</span>
@@ -166,7 +174,10 @@
         </div>
         <div class="explorer__summary">
           <p class="explorer__count" aria-live="polite" data-count></p>
-          <p class="explorer__note" data-note></p>
+          <div class="infotip" data-infotip>
+            <button class="infotip__btn" type="button" aria-label="About these places" aria-describedby="explorer-note" aria-expanded="false" data-infotip-btn><i data-lucide="info"></i></button>
+            <p class="infotip__bubble" id="explorer-note" role="tooltip" data-note></p>
+          </div>
         </div>
         <ol class="places" data-places data-lenis-prevent></ol>
       </div>
@@ -186,21 +197,21 @@
           <p class="lede">By sea from Dumaguete or Bohol, or by air from Cebu. RLD Resort is a short tricycle ride from Siquijor Port.</p>
         </div>
         <div class="arrive">
-          <!-- guide:arrive -->
+          <!-- render:arrive -->
         </div>
         <ul class="around" aria-label="What getting around costs">
-          <!-- guide:around -->
+          <!-- render:around -->
         </ul>
 
         <h2 class="h2 tips__subhead" id="good-to-know" data-split>Good to know</h2>
         <ul class="know">
-          <!-- guide:know -->
+          <!-- render:know -->
           <li class="know__ask"><i data-lucide="message-circle"></i><div><h4>Ask us</h4><p>Not sure where to go, or how to get there? Message RLD Resort on <a href="https://m.me/rld.resorts.siq" target="_blank" rel="noopener">Messenger</a> or <a href="https://wa.me/639753769041" target="_blank" rel="noopener">WhatsApp</a>. The team is happy to help plan your days.</p></div></li>
         </ul>
 
         <details class="sources">
           <summary>Sources and photo credits</summary>
-          <!-- guide:sources -->
+          <!-- render:sources -->
         </details>
       </div>
     </section>

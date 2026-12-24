@@ -2,18 +2,21 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import {
   createElement, Landmark, Umbrella, Mountain, CalendarHeart, UtensilsCrossed, Coffee, IceCreamCone, CookingPot, Store, Pill, Banknote,
-  Ship, Hamburger, ShoppingBag, Hospital, Fuel, Clock3, Navigation, Star, LoaderCircle, LocateFixed, Phone, Ticket,
+  Ship, Hamburger, ShoppingBag, Hospital, Fuel, Clock3, Navigation, Star, LoaderCircle, LocateFixed, Phone, Ticket, Siren, Mail, WashingMachine,
 } from 'lucide';
 import { CURATED, CATEGORIES, GROUPS, RLD } from '../data/curated.js';
 import OSM from '../data/osm-places.json';
 import { distanceKm, formatKm, directionsUrl, placeUrl } from './geo.js';
 import { gsap, reducedMotion, scrollToTarget } from './motion.js';
+import { SPOTS } from '../data/guide.js';
+import { initChipbar } from './chipbar.js';
+import { initInfotip } from './infotip.js';
 
 const NODES = {
   landmark: Landmark, umbrella: Umbrella, mountain: Mountain, 'calendar-heart': CalendarHeart, 'utensils-crossed': UtensilsCrossed,
   coffee: Coffee, 'ice-cream-cone': IceCreamCone, 'cooking-pot': CookingPot, store: Store, pill: Pill, banknote: Banknote, ship: Ship,
   hamburger: Hamburger, 'shopping-bag': ShoppingBag, hospital: Hospital, fuel: Fuel, clock: Clock3, navigation: Navigation, star: Star,
-  loader: LoaderCircle, locate: LocateFixed, phone: Phone, ticket: Ticket,
+  loader: LoaderCircle, locate: LocateFixed, phone: Phone, ticket: Ticket, siren: Siren, mail: Mail, 'washing-machine': WashingMachine,
 };
 const svgCache = {};
 const svg = (name) => {
@@ -42,6 +45,7 @@ export const PLACES = [
   ...OSM.filter((p) => !curatedKeys.some((k) => k.includes(norm(p.name)) || norm(p.name).includes(k))).map((p) => ({ ...p, source: 'osm' })),
 ];
 const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
+const PHOTOS = Object.fromEntries(SPOTS.filter((s) => s.photo).map((s) => [s.map, s.photo]));
 const groupOf = (p) => CAT[p.cats[0]].group;
 
 export function initExplorer(lenis) {
@@ -54,6 +58,8 @@ export function initExplorer(lenis) {
   const listEl = $('[data-places]');
   const countEl = $('[data-count]');
   const noteEl = $('[data-note]');
+  const tipEl = $('[data-infotip]');
+  const tip = initInfotip(tipEl, { autoShowOn: root });
   const statusEl = $('[data-origin-status]');
   const originBtns = [...root.querySelectorAll('[data-origin]')];
   const hintEl = $('[data-map-hint]');
@@ -107,7 +113,14 @@ export function initExplorer(lenis) {
       }),
     });
     m.bindPopup(() => popupHtml(p), { minWidth: 230, maxWidth: 280, autoPanPaddingTopLeft: [20, 70], autoPanPaddingBottomRight: [20, 40] });
-    m.on('popupopen', () => mark(p.id));
+    m.on('popupopen', (ev) => {
+      mark(p.id);
+      // Re-fit once the photo is in, so the whole popup pans into view.
+      const img = ev.popup.getElement()?.querySelector('.pop__photo img');
+      if (img && !img.complete) img.addEventListener('load', () => ev.popup.isOpen() && ev.popup.update(), { once: true });
+      else requestAnimationFrame(() => ev.popup.isOpen() && ev.popup.update());
+    });
+    m.on('popupclose', () => state.selected === p.id && clearSelection());
     markers[p.id] = m;
   });
 
@@ -124,7 +137,11 @@ export function initExplorer(lenis) {
     const actions = p.lat == null ? '' : `<div class="pop__actions">
       <a class="btn btn--sea btn--sm" href="${directionsUrl(state.origin, p)}" target="_blank" rel="noopener">${svg('navigation')} Directions</a>
       <a class="pop__link" href="${placeUrl(p)}" target="_blank" rel="noopener">Open in Google Maps</a></div>`;
-    return `<div class="pop">
+    const ph = PHOTOS[p.id];
+    const photo = ph
+      ? `<figure class="pop__photo"><img src="images/guide/${ph.src}-480.webp" alt="${esc(ph.alt)}" width="480" height="360" decoding="async" /><figcaption>Photo: <a href="${ph.credit.page}" target="_blank" rel="noopener">${esc(ph.credit.author)}</a>, ${esc(ph.credit.license)}</figcaption></figure>`
+      : '';
+    return `<div class="pop${ph ? ' pop--photo' : ''}">${photo}
       <h3>${esc(p.name)}${p.pick ? ' <em class="badge">RLD pick</em>' : ''}</h3>
       <p class="pop__meta">${esc(metaLine(p))}</p>
       ${p.desc ? `<p class="pop__desc">${esc(p.desc)}</p>` : ''}
@@ -161,7 +178,8 @@ export function initExplorer(lenis) {
     shown = visible();
     const label = state.cat ? CAT[state.cat].label : GROUPS.find((g) => g.id === state.group).label;
     countEl.textContent = shown.length ? `${shown.length} ${shown.length === 1 ? 'place' : 'places'} in ${label}, nearest to ${state.origin.kind === 'me' ? 'you' : 'RLD Resort'} first` : '';
-    noteEl.textContent = NOTES[state.group];
+    noteEl.textContent = NOTES[state.group] || '';
+    tipEl.hidden = !NOTES[state.group];
     if (!shown.length) {
       listEl.innerHTML = `<li class="places__empty"><strong>No places match “${esc(state.query)}”.</strong><span>Try another word, or switch categories above.</span></li>`;
     } else {
@@ -207,6 +225,19 @@ export function initExplorer(lenis) {
       m.setZIndexOffset(mid === id ? 2000 : 0);
     });
     history.replaceState(null, '', `#${id}`);
+  }
+
+  function clearSelection() {
+    if (!state.selected) return;
+    const m = markers[state.selected];
+    state.selected = null;
+    listEl.querySelectorAll('.place.is-active').forEach((li) => li.classList.remove('is-active'));
+    Object.values(markers).forEach((mk) => {
+      mk.getElement()?.classList.remove('is-active');
+      mk.setZIndexOffset(0);
+    });
+    if (m?.isPopupOpen()) m.closePopup();
+    history.replaceState(null, '', location.pathname + location.search);
   }
 
   function select(id, { fly = true, revealMap = false } = {}) {
@@ -276,21 +307,26 @@ export function initExplorer(lenis) {
   groupsEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-group]');
     if (!b || b.dataset.group === state.group) return;
+    clearSelection();
     state.group = b.dataset.group;
     state.cat = null;
     render();
+    tip.flash();
   });
   groupsEl.addEventListener('keydown', (e) => {
     if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
     const i = GROUPS.findIndex((g) => g.id === state.group);
+    clearSelection();
     state.group = GROUPS[(i + (e.key === 'ArrowRight' ? 1 : GROUPS.length - 1)) % GROUPS.length].id;
     state.cat = null;
     render();
+    tip.flash();
     groupsEl.querySelector('[aria-selected="true"]').focus();
   });
   chipsEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-cat]');
     if (!b) return;
+    clearSelection();
     state.cat = b.dataset.cat || null;
     renderChips();
     renderList();
@@ -300,15 +336,19 @@ export function initExplorer(lenis) {
     clearTimeout(t);
     t = setTimeout(() => {
       state.query = searchEl.value.trim();
+      clearSelection();
       renderList();
     }, 120);
   });
   listEl.addEventListener('click', (e) => {
     const b = e.target.closest('[data-select]');
-    if (b) select(b.dataset.select, { revealMap: true });
+    if (!b) return;
+    if (b.dataset.select === state.selected) clearSelection();
+    else select(b.dataset.select, { revealMap: true });
   });
 
   render();
+  initChipbar(chipsEl.closest('[data-chipbar]'));
   requestAnimationFrame(() => map.invalidateSize());
   const fromHash = decodeURIComponent(location.hash.slice(1));
   if (BY_ID[fromHash]) {

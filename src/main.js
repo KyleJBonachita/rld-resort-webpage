@@ -41,7 +41,7 @@ initNav(lenis);
 initInquiry();
 initFaq();
 initNightVideo();
-initLazyMap();
+initLazyMap(introDone);
 initConfetti();
 
 introDone.then(() => hero.play());

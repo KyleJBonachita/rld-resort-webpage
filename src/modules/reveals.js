@@ -51,7 +51,7 @@ export function initReveals() {
 
   // Map opens like a ripple.
   const map = document.querySelector('[data-map]');
-  if (map) gsap.from(map, { clipPath: 'circle(0% at 50% 50%)', duration: 1.6, ease: 'expo.inOut', scrollTrigger: once(map, 'top 75%') });
+  if (map) gsap.from(map, { clipPath: 'circle(8% at 50% 50%)', duration: 1.1, ease: 'expo.out', scrollTrigger: once(map, 'top 95%') });
   gsap.from('.location__gate .plate', { rotate: -14, y: 60, opacity: 0, duration: 1.2, ease: 'back.out(1.6)', scrollTrigger: once('.location__gate') });
 
   gsap.from('.night__video', { scale: 0.86, opacity: 0, filter: 'blur(12px)', duration: 1.4, ease: 'expo.out', scrollTrigger: once('.night__video') });

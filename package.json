@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "places": "node scripts/build-places.mjs"
+    "places": "node scripts/build-places.mjs",
+    "routes": "node scripts/build-routes.mjs"
   },
   "keywords": [],
   "author": "",

@@ -47,7 +47,7 @@ export function runIntro(lenis, { tour = 'auto', textures } = {}) {
     el = pristine.cloneNode(true);
     document.body.prepend(el);
   }
-  if (!el) return Promise.resolve();
+  if (!el || el.classList.contains('is-live')) return Promise.resolve(); // missing, or already playing
   el.classList.add('is-live');
   if (reducedMotion) {
     el.remove();
@@ -66,6 +66,9 @@ export function runIntro(lenis, { tour = 'auto', textures } = {}) {
 
   lenis?.stop();
   document.body.classList.add('is-locked');
+  // The page behind can't take focus or clicks while the intro plays (so Space can't press a button back there).
+  const behind = [...document.body.children].filter((n) => n !== el && !n.inert);
+  behind.forEach((n) => (n.inert = true));
   const q = (s) => el.querySelector(s);
   const skip = q('.intro__skip');
 
@@ -89,6 +92,7 @@ export function runIntro(lenis, { tour = 'auto', textures } = {}) {
       tourInstance?.dispose();
       tourReady.then((t) => t?.dispose());
       el.remove();
+      behind.forEach((n) => (n.inert = false));
       document.body.classList.remove('is-locked');
       lenis?.start();
       window.removeEventListener('keydown', onKey);

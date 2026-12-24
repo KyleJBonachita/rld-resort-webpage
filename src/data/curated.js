@@ -29,6 +29,9 @@ export const CATEGORIES = [
   { id: 'stores', group: 'essentials', label: 'Stores', one: 'Store', icon: 'shopping-bag', color: '#0a3d5e' },
   { id: 'health', group: 'essentials', label: 'Hospitals & clinics', one: 'Hospital & clinic', icon: 'hospital', color: '#b42318' },
   { id: 'gas', group: 'essentials', label: 'Gas stations', one: 'Gas station', icon: 'fuel', color: '#0a3d5e' },
+  { id: 'police', group: 'essentials', label: 'Police', one: 'Police', icon: 'siren', color: '#1f3a93' },
+  { id: 'post', group: 'essentials', label: 'Post office', one: 'Post office', icon: 'mail', color: '#0a3d5e' },
+  { id: 'laundry', group: 'essentials', label: 'Laundry', one: 'Laundry', icon: 'washing-machine', color: '#0a3d5e' },
 ];
 
 export const CURATED = [

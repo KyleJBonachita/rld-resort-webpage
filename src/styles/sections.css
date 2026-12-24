@@ -175,8 +175,31 @@
 .location__gate figcaption { font-weight: 600; color: var(--ink-soft); font-size: var(--step--1); }
 .location__map { min-height: 460px; border: 7px solid #fff; background: var(--sky-pale); }
 .location__map { display: grid; }
-.location__map::before { content: 'Loading map…'; grid-area: 1 / 1; place-self: center; font-weight: 700; color: var(--sea-deep); }
-.location__map iframe { grid-area: 1 / 1; position: relative;  width: 100%; height: 100%; min-height: 446px; border: 0; filter: saturate(1.1); }
+.location__map { position: relative; overflow: hidden; }
+.location__map iframe { grid-area: 1 / 1; position: relative; z-index: 1; width: 100%; height: 100%; min-height: 446px; border: 0; filter: saturate(1.1); opacity: 0; transition: opacity 0.8s; }
+.location__map.is-loaded iframe { opacity: 1; }
+/* The page's own map of the area, shown instantly until Google Maps has loaded */
+.locmap { grid-area: 1 / 1; position: relative; min-height: 100%; background: var(--sea); }
+.locmap > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.locmap__sea { fill: #2a9ad8; }
+.locmap__reef { fill: none; stroke: #47d6d4; stroke-opacity: 0.55; stroke-width: 26; stroke-linejoin: round; }
+.locmap__land { fill: #5aa64e; stroke: var(--sand); stroke-width: 7; stroke-linejoin: round; paint-order: stroke; }
+.locmap__road { fill: none; stroke: #fff8e6; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.locmap__mark circle { fill: var(--sea-deep); stroke: #fff; stroke-width: 2.5; }
+.locmap__mark--beach circle { fill: #1d86c4; }
+.locmap__mark--town circle { fill: var(--terra); }
+.locmap__mark text, .locmap__home text { font: 800 11px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: #fff8e6; stroke-width: 3.5px; stroke-linejoin: round; }
+.locmap__home circle { fill: #fff; stroke: var(--terra); stroke-width: 3.5; }
+.locmap__home .locmap__pulse { fill: none; transform-box: fill-box; transform-origin: center; animation: ping 2.2s ease-out infinite; }
+.locmap__home text { font-size: 14px; }
+.locmap__home .locmap__sub { font-size: 10px; font-weight: 700; fill: var(--ink-soft); }
+.locmap__status {
+  position: absolute; left: 50%; bottom: 1rem; display: inline-flex; align-items: center; gap: 0.4rem; margin: 0; padding: 0.35rem 0.8rem; border-radius: 99px;
+  background: var(--cream); color: var(--sea-ink); font-weight: 700; font-size: 0.82rem; transform: translateX(-50%); box-shadow: 0 10px 22px -12px rgb(7 26 43 / 0.6);
+}
+.locmap__status svg { width: 1rem; height: 1rem; color: var(--terra); animation: locmap-bob 1.2s ease-in-out infinite; }
+.locmap__credit { position: absolute; right: 0.5rem; top: 0.4rem; margin: 0; font-size: 0.62rem; color: rgb(255 255 255 / 0.85); }
+@keyframes locmap-bob { 50% { transform: translateY(-3px); } }
 
 /* ---------- Night ---------- */
 .night { padding-block: var(--space-2xl) var(--space-xl); color: var(--cream); }

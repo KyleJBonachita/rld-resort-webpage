@@ -5,8 +5,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const BBOX = '9.08,123.43,9.33,123.76';
 const QUERY = `[out:json][timeout:90];(
-nwr["amenity"~"^(restaurant|cafe|fast_food|ice_cream|bar|marketplace|pharmacy|atm|bank|hospital|clinic|fuel|ferry_terminal)$"](${BBOX});
-nwr["shop"~"^(bakery|pastry|confectionery|coffee|mall|supermarket|department_store|chemist)$"](${BBOX});
+nwr["amenity"~"^(restaurant|cafe|fast_food|ice_cream|bar|marketplace|pharmacy|atm|bank|hospital|clinic|fuel|ferry_terminal|police|post_office)$"](${BBOX});
+nwr["shop"~"^(bakery|pastry|confectionery|coffee|mall|supermarket|department_store|chemist|laundry|dry_cleaning)$"](${BBOX});
 );out center tags;`;
 const MIRRORS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'];
 
@@ -40,6 +40,9 @@ function categorize(t) {
   if (a === 'fuel') cats.push('gas');
   if (a === 'ferry_terminal') cats.push('ports');
   if (['mall', 'supermarket', 'department_store'].includes(s)) cats.push('stores');
+  if (a === 'police') cats.push('police');
+  if (a === 'post_office') cats.push('post');
+  if (s === 'laundry' || s === 'dry_cleaning') cats.push('laundry');
   return [...new Set(cats)];
 }
 
@@ -63,6 +66,9 @@ function describe(t, cats) {
   if (local) return local[1];
   if (cats.includes('ports')) return 'Ferry port. Tricycles usually wait outside for rides around the island.';
   if (cats.includes('fastfood')) return 'Fast-food chain.';
+  if (cats.includes('police')) return 'Police station.';
+  if (cats.includes('post')) return 'Post office.';
+  if (cats.includes('laundry')) return 'Laundry service.';
   if (t.cuisine) return `Cuisine: ${t.cuisine.replace(/_/g, ' ').replace(/;/g, ', ')}.`;
   return '';
 }

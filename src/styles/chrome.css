@@ -3,7 +3,7 @@
    while the page boots, and never waits for JS or a webfont: the wordmark is outlined SVG in index.html. */
 .intro { display: none; }
 .js .intro {
-  display: block; position: fixed; inset: 0; z-index: 300; overflow: hidden; pointer-events: auto; background: var(--sky-pale);
+  display: block; position: fixed; inset: 0; z-index: 300; overflow: hidden; pointer-events: auto;
   /* Failsafe: if the scripts never run, fade out so the page is still usable. JS adds .is-live to cancel this. */
   animation: intro-failsafe 0.6s 12s both;
 }

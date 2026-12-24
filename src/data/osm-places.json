@@ -441,6 +441,19 @@
   "phone": "09559646175"
  },
  {
+  "id": "osm-n13629576501",
+  "name": "Drop & Go",
+  "cats": [
+   "laundry"
+  ],
+  "lat": 9.152521,
+  "lng": 123.498714,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Laundry service.",
+  "hours": "Mo-Su 08:00-17:30"
+ },
+ {
   "id": "osm-n5123170922",
   "name": "Dui marketing",
   "cats": [
@@ -511,6 +524,30 @@
   "town": "Siquijor",
   "near": true,
   "desc": ""
+ },
+ {
+  "id": "osm-n8079432209",
+  "name": "Enrique Villanueva New Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.278278,
+  "lng": 123.644342,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": "Police station."
+ },
+ {
+  "id": "osm-w717460042",
+  "name": "Enrique Villanueva Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.276495,
+  "lng": 123.647043,
+  "town": "Enrique Villanueva",
+  "near": true,
+  "desc": "Police station."
  },
  {
   "id": "osm-w1442068723",
@@ -646,6 +683,20 @@
   "town": "Lazi",
   "near": true,
   "desc": ""
+ },
+ {
+  "id": "osm-n14131087018",
+  "name": "H&C Laundry Shop",
+  "cats": [
+   "laundry"
+  ],
+  "lat": 9.176732,
+  "lng": 123.472503,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Laundry service.",
+  "hours": "Mon-Fri 9AM-10PM but half on Sundays",
+  "phone": "+639294372408"
  },
  {
   "id": "osm-n13797181704",
@@ -980,6 +1031,19 @@
   "desc": ""
  },
  {
+  "id": "osm-w947619484",
+  "name": "Larena Municipal Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.249367,
+  "lng": 123.595001,
+  "town": "Larena",
+  "near": false,
+  "desc": "Police station.",
+  "hours": "24/7"
+ },
+ {
   "id": "osm-n9325220491",
   "name": "Larena Port",
   "cats": [
@@ -1050,6 +1114,18 @@
   "town": "Lazi",
   "near": true,
   "desc": ""
+ },
+ {
+  "id": "osm-w711594076",
+  "name": "Lazi Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.128884,
+  "lng": 123.633324,
+  "town": "Lazi",
+  "near": true,
+  "desc": "Police station."
  },
  {
   "id": "osm-n11607120192",
@@ -1199,6 +1275,18 @@
   "hours": "Mo-Su 10:00-22:00"
  },
  {
+  "id": "osm-w1089885169",
+  "name": "Maria Municipal Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.196384,
+  "lng": 123.654649,
+  "town": "Maria",
+  "near": false,
+  "desc": "Police station."
+ },
+ {
   "id": "osm-w611791344",
   "name": "Maria Public Market",
   "cats": [
@@ -1283,6 +1371,20 @@
   "town": "Larena",
   "near": true,
   "desc": ""
+ },
+ {
+  "id": "osm-n14501253518",
+  "name": "Mystropical Cocktails Bar",
+  "cats": [
+   "food"
+  ],
+  "lat": 9.165112,
+  "lng": 123.48535,
+  "town": "San Juan",
+  "near": false,
+  "desc": "",
+  "hours": "Mo-Su 16:30-00:30",
+  "phone": "+63 960 274 0066"
  },
  {
   "id": "osm-n12617628594",
@@ -1430,6 +1532,18 @@
   "town": "San Juan",
   "near": true,
   "desc": ""
+ },
+ {
+  "id": "osm-n3884392077",
+  "name": "PHLPost",
+  "cats": [
+   "post"
+  ],
+  "lat": 9.21393,
+  "lng": 123.513946,
+  "town": "Siquijor",
+  "near": false,
+  "desc": "Post office."
  },
  {
   "id": "osm-n616296945",
@@ -1641,6 +1755,19 @@
   "desc": ""
  },
  {
+  "id": "osm-w1443414663",
+  "name": "San Juan Municipal Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.163057,
+  "lng": 123.493875,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Police station.",
+  "hours": "24/7"
+ },
+ {
   "id": "osm-w1036432734",
   "name": "San Juan Public Market",
   "cats": [
@@ -1726,6 +1853,30 @@
   "desc": ""
  },
  {
+  "id": "osm-n13683707221",
+  "name": "Siquijor Maritime Law Enforcement Team",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.21403,
+  "lng": 123.514466,
+  "town": "Siquijor",
+  "near": false,
+  "desc": "Police station."
+ },
+ {
+  "id": "osm-w547595274",
+  "name": "Siquijor Police Station",
+  "cats": [
+   "police"
+  ],
+  "lat": 9.21502,
+  "lng": 123.51533,
+  "town": "Siquijor",
+  "near": false,
+  "desc": "Police station."
+ },
+ {
   "id": "osm-n268430782",
   "name": "Siquijor Port",
   "cats": [
@@ -1761,6 +1912,18 @@
   "town": "Siquijor",
   "near": false,
   "desc": ""
+ },
+ {
+  "id": "osm-n12606683001",
+  "name": "SoapBox Laundry Services",
+  "cats": [
+   "laundry"
+  ],
+  "lat": 9.126532,
+  "lng": 123.538314,
+  "town": "San Juan",
+  "near": true,
+  "desc": "Laundry service."
  },
  {
   "id": "osm-n6417377186",

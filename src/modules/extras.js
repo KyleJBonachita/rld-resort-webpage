@@ -45,17 +45,27 @@ export function initNightVideo() {
   ).observe(video);
 }
 
-export function initLazyMap() {
+/** Google Maps loads well before it scrolls into view (and in the background after the intro on fast connections);
+ * until then the page shows its own lightweight map of the area. */
+export function initLazyMap(afterIntro = Promise.resolve()) {
   const frame = document.querySelector('[data-map] iframe');
   if (!frame) return;
+  const box = frame.closest('[data-map]');
+  frame.addEventListener('load', () => frame.src && box.classList.add('is-loaded'));
+  const load = () => {
+    if (!frame.src) frame.src = frame.dataset.src;
+  };
   new IntersectionObserver(
     ([entry], obs) => {
       if (!entry.isIntersecting) return;
-      frame.src = frame.dataset.src;
+      load();
       obs.disconnect();
     },
-    { rootMargin: '800px 0px' },
+    { rootMargin: '150% 0px' },
   ).observe(frame);
+  const net = navigator.connection;
+  if (net?.saveData || /2g|3g/.test(net?.effectiveType || '')) return;
+  afterIntro.then(() => setTimeout(() => (window.requestIdleCallback || setTimeout)(load), 2500));
 }
 
 const CONFETTI = ['#ffc93c', '#5fb8e8', '#23774a', '#fff7e8', '#ecd6ae', '#8fd19e'];
