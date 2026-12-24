@@ -14,6 +14,7 @@ import { initNav } from './modules/nav.js';
 import { initExplorer } from './modules/explorer.js';
 import { initSuggest } from './modules/suggest.js';
 import { renderIslandMap } from './modules/island-map.js';
+import { initGuideContent } from './modules/guide-content.js';
 
 const textures = initTextures();
 renderIcons();
@@ -23,6 +24,7 @@ const lenis = createSmoothScroll();
 initNav(lenis);
 const explorer = initExplorer(lenis);
 initSuggest(explorer);
+initGuideContent({ explorer });
 renderIslandMap(document.querySelector('[data-island-map]'), textures, (id) => explorer?.focus(id));
 
 // Hero stats count up from the real data.
@@ -47,11 +49,6 @@ if (!reducedMotion) {
       aria: 'auto',
       onSplit: (self) => gsap.from(self.lines, { yPercent: 110, duration: 1.1, ease: 'expo.out', stagger: 0.09, scrollTrigger: { trigger: el, start: 'top 86%', once: true } }),
     });
-  });
-  ScrollTrigger.batch('.tips__list li', {
-    start: 'top 90%',
-    once: true,
-    onEnter: (els) => gsap.from(els, { y: 40, opacity: 0, duration: 0.9, ease: 'back.out(1.6)', stagger: 0.08 }),
   });
   gsap.from('.suggest__form', { y: 60, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.suggest__form', start: 'top 85%', once: true } });
 }

@@ -7,7 +7,7 @@ import './styles/sections.css';
 import './styles/textures.css';
 
 import { ScrollTrigger, createSmoothScroll } from './modules/motion.js';
-import { runIntro, canRunTrip } from './modules/intro.js';
+import { runIntro, canRunTour } from './modules/intro.js';
 import { initTextures } from './modules/textures.js';
 import { renderIcons } from './modules/icons.js';
 import { renderExplorePicks } from './modules/explore.js';
@@ -21,13 +21,15 @@ import { initNav } from './modules/nav.js';
 import { initInquiry } from './modules/inquiry.js';
 import { initFaq, initNightVideo, initLazyMap, initConfetti } from './modules/extras.js';
 
-initTextures();
+const textures = initTextures();
 renderExplorePicks();
 renderIcons();
 
 document.querySelector('[data-year]').textContent = new Date().getFullYear();
 
 const lenis = createSmoothScroll();
+// Start the intro first, so the island tour downloads while the CSS sunrise plays.
+const introDone = runIntro(lenis, { textures });
 const hero = createHero();
 const fireflies = createFireflies(document.querySelector('.sky__fireflies'));
 
@@ -42,13 +44,13 @@ initNightVideo();
 initLazyMap();
 initConfetti();
 
-runIntro(lenis).then(() => hero.play());
+introDone.then(() => hero.play());
 
-// Replay the boat trip on demand.
-if (canRunTrip()) {
-  document.querySelectorAll('[data-replay-trip]').forEach((btn) => {
+// Replay the island tour on demand.
+if (canRunTour()) {
+  document.querySelectorAll('[data-replay-tour]').forEach((btn) => {
     btn.hidden = false;
-    btn.addEventListener('click', () => runIntro(lenis, { trip: 'force' }));
+    btn.addEventListener('click', () => runIntro(lenis, { tour: 'force', textures }));
   });
 }
 

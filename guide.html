@@ -4,16 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Siquijor Island Guide · RLD Resort</title>
-  <meta name="description" content="RLD Resort's map of Siquijor: waterfalls, beaches, sunset spots, food, and essentials like markets, pharmacies, ATMs, and ports, with directions from the resort or from where you are." />
+  <meta name="description" content="RLD Resort's guide to Siquijor: what's around the resort, top spots with entrance fees and tips, day plans, ferries and flights, and a map of beaches, falls, food, and essentials with directions from the resort." />
   <meta name="theme-color" content="#5fb8e8" />
   <meta property="og:title" content="Siquijor Island Guide · RLD Resort" />
-  <meta property="og:description" content="Waterfalls, beaches, sunsets, food, and the practical stuff, mapped by RLD Resort." />
+  <meta property="og:description" content="Top spots with fees and tips, day plans, ferries and flights, and a map of the whole island, from RLD Resort in Polangyuta." />
   <meta property="og:image" content="https://rldresort.siquijor.workers.dev/images/Resort-main.jpg" />
   <link rel="icon" href="images/Resort-main-logo.jpg" />
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="guide-page">
   <a class="skip-link" href="#main">Skip to content</a>
+  <!-- guide:sprite -->
 
   <div class="sky" aria-hidden="true">
     <div class="sky__sun"></div>
@@ -44,10 +45,12 @@
     <div class="menu__tide"></div>
     <nav class="menu__links" aria-label="Mobile">
       <a href="index.html">Home</a>
+      <a href="#nearby">Around RLD</a>
+      <a href="#spots">Top spots</a>
+      <a href="#plans">Day plans</a>
       <a href="#explorer">Island map</a>
-      <a href="#tips">Getting around</a>
+      <a href="#tips">Getting here</a>
       <a href="#suggest">Suggest a spot</a>
-      <a href="index.html#stay">Rooms</a>
       <a href="index.html#inquire">Inquire</a>
     </nav>
     <div class="menu__contact">
@@ -61,12 +64,20 @@
       <div class="wrap ghero__inner">
         <h1 class="ghero__title" id="guide-title" data-ghero>Siquijor Island Guide</h1>
         <p class="ghero__lede" data-ghero>
-          Waterfalls, beaches, sunset spots, places to eat, and the practical stuff: markets, pharmacies, ATMs, and where to catch a tricycle. Tap any place for directions from RLD Resort or from where you are.
+          What’s around the resort, the island’s best spots with entrance fees and tips, three day plans, and how to get here. Plus a map of beaches, falls, food, and essentials, with directions from RLD Resort or from where you are.
         </p>
         <div class="ghero__actions" data-ghero>
-          <a class="btn btn--sun btn--lg" href="#explorer">Open the map <i data-lucide="map"></i></a>
-          <a class="btn btn--ghost btn--lg" href="#suggest">Suggest a spot</a>
+          <a class="btn btn--sun btn--lg" href="#spots">See the top spots <i data-lucide="arrow-down"></i></a>
+          <a class="btn btn--ghost btn--lg" href="#explorer">Open the map <i data-lucide="map"></i></a>
         </div>
+        <nav class="ghero__jump" aria-label="On this page" data-ghero>
+          <a href="#nearby">Around RLD</a>
+          <a href="#spots">Top spots</a>
+          <a href="#plans">Day plans</a>
+          <a href="#explorer">Island map</a>
+          <a href="#tips">Getting here</a>
+          <a href="#good-to-know">Good to know</a>
+        </nav>
         <ul class="ghero__stats" data-ghero>
           <li><strong data-stat="picks">0</strong><span>RLD picks</span></li>
           <li><strong data-stat="all">0</strong><span>places mapped</span></li>
@@ -82,6 +93,54 @@
         <div class="wave wave--3"></div>
         <div class="wave wave--sand wave--crest"></div>
         <div class="wave wave--sand"></div>
+      </div>
+    </section>
+
+    <section class="nearby band band--sand" id="nearby" aria-labelledby="nearby-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Hotel surroundings</p>
+          <h2 class="h2" id="nearby-title" data-split>Around RLD Resort</h2>
+          <p class="lede">Everything close to the resort in Polangyuta, from the port beach to the airports. Distances are straight-line from the resort; tap a place for directions.</p>
+        </div>
+        <div class="nearby__grid">
+          <figure class="radar" data-radar>
+            <!-- guide:radar -->
+            <figcaption>Rings at 2, 5 and 10 km from RLD. Hover or tap a place to find it.</figcaption>
+          </figure>
+          <div class="nearby__lists" data-nearby>
+            <!-- guide:nearby -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="spots band band--shell" id="spots" aria-labelledby="spots-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">Fees and tips checked December 2026</p>
+          <h2 class="h2" id="spots-title" data-split>Top spots, with the details that matter</h2>
+          <p class="lede">Entrance fees, opening hours, the best time to go, and tips from recent guides and visitor reviews. Prices change, so carry small notes and confirm on the day.</p>
+        </div>
+        <div class="chips spots__filters" role="group" aria-label="Show spots by type" data-spot-filters>
+          <!-- guide:spot-filters -->
+        </div>
+        <div class="spots__grid" data-spots>
+          <!-- guide:spots -->
+        </div>
+      </div>
+    </section>
+
+    <section class="plans band band--coconut" id="plans" aria-labelledby="plans-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker kicker--light">Three days from RLD</p>
+          <h2 class="h2" id="plans-title" data-split>Plan your island days</h2>
+          <p class="lede">Three loops that start and end at the resort, grouped by area so you ride less and swim more. Times are a suggestion; the island runs on its own clock.</p>
+        </div>
+        <ol class="plans__grid">
+          <!-- guide:plans -->
+        </ol>
       </div>
     </section>
 
@@ -120,18 +179,29 @@
     </section>
 
     <section class="tips band band--sea" id="tips" aria-labelledby="tips-title">
-      <div class="wrap tips__grid">
-        <div>
-          <h2 class="h2" id="tips-title" data-split>Getting around, the easy way.</h2>
-          <p class="lede">A few things the RLD team tells every guest before they head out.</p>
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker kicker--light">Fares checked December 2026</p>
+          <h2 class="h2" id="tips-title" data-split>Getting here and around</h2>
+          <p class="lede">By sea from Dumaguete or Bohol, or by air from Cebu. RLD Resort is a short tricycle ride from Siquijor Port.</p>
         </div>
-        <ul class="tips__list">
-          <li><i data-lucide="ship"></i><div><h3>Arriving</h3><p>Ferries come into Siquijor Port and Larena Port. RLD Resort is a short tricycle ride from Siquijor Port.</p></div></li>
-          <li><i data-lucide="bike"></i><div><h3>Getting around</h3><p>Tricycles wait at the ports and public markets, so agree on the fare before you ride. Many visitors rent a motorbike to loop the coastal road.</p></div></li>
-          <li><i data-lucide="wallet"></i><div><h3>Cash</h3><p>Bring enough cash. ATMs are mostly in the town centers, so withdraw before a day out.</p></div></li>
-          <li><i data-lucide="clock-3"></i><div><h3>Timing</h3><p>Visit waterfalls early for quieter pools, and save the west coast for sunset.</p></div></li>
-          <li><i data-lucide="message-circle"></i><div><h3>Ask us</h3><p>Not sure where to go? Message RLD Resort on <a href="https://m.me/rld.resorts.siq" target="_blank" rel="noopener">Messenger</a> or <a href="https://wa.me/639753769041" target="_blank" rel="noopener">WhatsApp</a>.</p></div></li>
+        <div class="arrive">
+          <!-- guide:arrive -->
+        </div>
+        <ul class="around" aria-label="What getting around costs">
+          <!-- guide:around -->
         </ul>
+
+        <h2 class="h2 tips__subhead" id="good-to-know" data-split>Good to know</h2>
+        <ul class="know">
+          <!-- guide:know -->
+          <li class="know__ask"><i data-lucide="message-circle"></i><div><h4>Ask us</h4><p>Not sure where to go, or how to get there? Message RLD Resort on <a href="https://m.me/rld.resorts.siq" target="_blank" rel="noopener">Messenger</a> or <a href="https://wa.me/639753769041" target="_blank" rel="noopener">WhatsApp</a>. The team is happy to help plan your days.</p></div></li>
+        </ul>
+
+        <details class="sources">
+          <summary>Sources and photo credits</summary>
+          <!-- guide:sources -->
+        </details>
       </div>
     </section>
 
@@ -187,7 +257,7 @@
       </nav>
     </div>
     <div class="footer__legal wrap">
-      <p>© <span data-year>2026</span> RLD Resort. Place data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</p>
+      <p>© <span data-year>2026</span> RLD Resort. Place data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors. Photos credited under <a href="#tips">Sources and photo credits</a>.</p>
     </div>
   </footer>
 

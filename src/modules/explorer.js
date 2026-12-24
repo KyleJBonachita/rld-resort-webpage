@@ -2,7 +2,7 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import {
   createElement, Landmark, Umbrella, Mountain, CalendarHeart, UtensilsCrossed, Coffee, IceCreamCone, CookingPot, Store, Pill, Banknote,
-  Ship, Hamburger, ShoppingBag, Hospital, Fuel, Clock3, Navigation, Star, LoaderCircle, LocateFixed, Phone,
+  Ship, Hamburger, ShoppingBag, Hospital, Fuel, Clock3, Navigation, Star, LoaderCircle, LocateFixed, Phone, Ticket,
 } from 'lucide';
 import { CURATED, CATEGORIES, GROUPS, RLD } from '../data/curated.js';
 import OSM from '../data/osm-places.json';
@@ -13,7 +13,7 @@ const NODES = {
   landmark: Landmark, umbrella: Umbrella, mountain: Mountain, 'calendar-heart': CalendarHeart, 'utensils-crossed': UtensilsCrossed,
   coffee: Coffee, 'ice-cream-cone': IceCreamCone, 'cooking-pot': CookingPot, store: Store, pill: Pill, banknote: Banknote, ship: Ship,
   hamburger: Hamburger, 'shopping-bag': ShoppingBag, hospital: Hospital, fuel: Fuel, clock: Clock3, navigation: Navigation, star: Star,
-  loader: LoaderCircle, locate: LocateFixed, phone: Phone,
+  loader: LoaderCircle, locate: LocateFixed, phone: Phone, ticket: Ticket,
 };
 const svgCache = {};
 const svg = (name) => {
@@ -129,6 +129,7 @@ export function initExplorer(lenis) {
       <p class="pop__meta">${esc(metaLine(p))}</p>
       ${p.desc ? `<p class="pop__desc">${esc(p.desc)}</p>` : ''}
       ${p.time ? `<p class="pop__time">${svg('clock')} Best: ${esc(p.time)}</p>` : ''}
+      ${p.fee ? `<p class="pop__time">${svg('ticket')} Entrance: ${esc(p.fee)}</p>` : ''}
       ${p.phone ? `<p class="pop__time">${svg('phone')} <a href="tel:${esc(p.phone.replace(/\s/g, ''))}">${esc(p.phone)}</a></p>` : ''}
       ${actions}</div>`;
   }
@@ -174,7 +175,7 @@ export function initExplorer(lenis) {
               <span class="place__name">${esc(p.name)}${p.pick ? '<em class="badge">RLD pick</em>' : ''}</span>
               <span class="place__meta">${esc(metaLine(p))}</span>
               ${p.desc ? `<span class="place__desc">${esc(p.desc)}</span>` : ''}
-              ${p.time ? `<span class="place__time">${svg('clock')} ${esc(p.time)}</span>` : ''}
+              ${p.time || p.fee ? `<span class="place__tags">${p.time ? `<span class="place__time">${svg('clock')} ${esc(p.time)}</span>` : ''}${p.fee ? `<span class="place__time place__fee">${svg('ticket')} ${esc(p.fee)}</span>` : ''}</span>` : ''}
             </span>
           </button>
           ${p.lat != null ? `<a class="place__go" href="${directionsUrl(state.origin, p)}" target="_blank" rel="noopener" aria-label="Directions to ${esc(p.name)} in Google Maps">${svg('navigation')}<span>Directions</span></a>` : ''}

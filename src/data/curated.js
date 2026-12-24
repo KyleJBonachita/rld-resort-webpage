@@ -2,6 +2,7 @@
 // cats: first category sets the marker icon; extra categories make it show up in those filters too.
 // time: optional "best time / season" note (also lists the place under "Time & season").
 // lat/lng: null for things that are not one place (shown in the list, without a pin).
+// fee: optional entrance fee note (checked December 2026, see src/data/guide.js for sources).
 
 export const RLD = { id: 'rld', name: 'RLD Resort', lat: 9.2035145, lng: 123.5091479, town: 'Polangyuta, Siquijor' };
 
@@ -32,36 +33,44 @@ export const CATEGORIES = [
 
 export const CURATED = [
   {
-    id: 'siquijor-church', name: 'Siquijor Church & Welcome sign', cats: ['spots'], lat: 9.2151, lng: 123.51395, town: 'Siquijor', pick: true,
+    id: 'siquijor-church', name: 'Siquijor Church & Welcome sign', cats: ['spots'], lat: 9.2151, lng: 123.51395, town: 'Siquijor', pick: true, fee: 'Free',
     desc: 'The coral-stone St. Francis of Assisi Church, a parish since 1783, with the Welcome to Siquijor sign right in front. A short walk from the port.',
   },
   {
-    id: 'balete', name: 'Old Enchanted Balete Tree', cats: ['spots'], lat: 9.12094, lng: 123.57549, town: 'Lazi', pick: true,
+    id: 'balete', name: 'Old Enchanted Balete Tree', cats: ['spots'], lat: 9.12094, lng: 123.57549, town: 'Lazi', pick: true, fee: 'About ₱20',
     desc: 'A giant balete tree said to be around 400 years old, with a spring-fed pool at its roots where little fish nibble your feet.',
   },
   {
-    id: 'cambugahay', name: 'Cambugahay Falls', cats: ['spots', 'seasonal'], lat: 9.14008, lng: 123.62674, town: 'Lazi', pick: true, time: 'Early morning',
+    id: 'cambugahay', name: 'Cambugahay Falls', cats: ['spots', 'seasonal'], lat: 9.14008, lng: 123.62674, town: 'Lazi', pick: true, time: 'Early morning', fee: '₱50 + parking',
     desc: 'Tiered turquoise pools with rope swings, down a long flight of steps. Arrive early for a quieter swim.',
   },
   {
-    id: 'lazi-church', name: 'Lazi Church & Convent', cats: ['spots'], lat: 9.12788, lng: 123.63381, town: 'Lazi', pick: true,
+    id: 'lazi-church', name: 'Lazi Church & Convent', cats: ['spots'], lat: 9.12788, lng: 123.63381, town: 'Lazi', pick: true, fee: 'Church free · museum ₱20–30',
     desc: 'San Isidro Labrador Church and its huge convent across the road, built of coral stone and hardwood in the late 1800s.',
   },
   {
-    id: 'bandilaan', name: 'Mt. Bandilaan Nature Park', cats: ['spots', 'views'], lat: 9.19046, lng: 123.58415, town: 'Siquijor', pick: true,
+    id: 'bandilaan', name: 'Mt. Bandilaan Nature Park', cats: ['spots', 'views'], lat: 9.19046, lng: 123.58415, town: 'Siquijor', pick: true, fee: 'Free',
     desc: "The island's highest point: shady forest trails, a view tower, and the Stations of the Cross. Usually cooler than the coast.",
   },
   {
-    id: 'cantabon', name: 'Cantabon Cave', cats: ['spots'], lat: 9.18774, lng: 123.56399, town: 'Siquijor',
+    id: 'cantabon', name: 'Cantabon Cave', cats: ['spots'], lat: 9.18774, lng: 123.56399, town: 'Siquijor', fee: '₱20 + guide',
     desc: 'A guided trek past stalactites and through an underground stream. Guides and helmets are arranged locally before you enter.',
   },
   {
-    id: 'lugnason', name: 'Lugnason Falls', cats: ['spots'], lat: 9.14805, lng: 123.53414, town: 'San Juan',
+    id: 'capilay', name: 'Capilay Spring Park', cats: ['spots'], lat: 9.15899, lng: 123.49344, town: 'San Juan', pick: true, fee: 'Free',
+    desc: 'A spring-fed public pool right in San Juan town, with shade and a playground. Free to enter and good with kids.',
+  },
+  {
+    id: 'lugnason', name: 'Lugnason Falls', cats: ['spots'], lat: 9.14805, lng: 123.53414, town: 'San Juan', fee: '₱20',
     desc: 'A smaller waterfall with a deep, cool pool. A quieter alternative to Cambugahay.',
   },
   {
-    id: 'boulevard', name: 'Siquijor Boulevard', cats: ['spots', 'views', 'seasonal'], lat: 9.21518, lng: 123.51031, town: 'Siquijor', time: 'Sunset',
+    id: 'boulevard', name: 'Siquijor Boulevard', cats: ['spots', 'views', 'seasonal'], lat: 9.21518, lng: 123.51031, town: 'Siquijor', time: 'Sunset', fee: 'Free',
     desc: 'Seafront promenade near the port with the I Love Siquijor sign and turquoise water behind it. Lovely at sunset, and close to RLD.',
+  },
+  {
+    id: 'guiwanon', name: 'Guiwanon Spring Park', cats: ['spots'], lat: 9.23209, lng: 123.56526, town: 'Siquijor', near: true, fee: 'About ₱10',
+    desc: 'A short boardwalk through mangroves where a freshwater spring meets the sea. Entry about ₱10; far better at high tide.',
   },
   {
     id: 'butterfly', name: 'Island Butterfly Garden', cats: ['spots'], lat: 9.19181, lng: 123.60259, town: 'Larena', near: true,
@@ -76,15 +85,15 @@ export const CURATED = [
     desc: 'A shady molave forest along the road down to Salagdoong Beach.',
   },
   {
-    id: 'paliton', name: 'Paliton Beach', cats: ['beaches', 'views', 'seasonal'], lat: 9.17836, lng: 123.46129, town: 'San Juan', pick: true, time: 'Golden hour',
+    id: 'paliton', name: 'Paliton Beach', cats: ['beaches', 'views', 'seasonal'], lat: 9.17836, lng: 123.46129, town: 'San Juan', pick: true, time: 'Golden hour', fee: '₱20 + parking',
     desc: "Powdery white sand, leaning coconut palms, and some of the island's best sunsets.",
   },
   {
-    id: 'salagdoong', name: 'Salagdoong Beach', cats: ['beaches', 'views'], lat: 9.21264, lng: 123.6812, town: 'Maria', pick: true,
+    id: 'salagdoong', name: 'Salagdoong Beach', cats: ['beaches', 'views'], lat: 9.21264, lng: 123.6812, town: 'Maria', pick: true, fee: '₱50 + parking',
     desc: 'Clear water with cliff-jumping platforms and a sandy cove.',
   },
   {
-    id: 'tubod', name: 'Tubod Marine Sanctuary', cats: ['beaches'], lat: 9.14181, lng: 123.5094, town: 'San Juan', pick: true,
+    id: 'tubod', name: 'Tubod Marine Sanctuary', cats: ['beaches'], lat: 9.14181, lng: 123.5094, town: 'San Juan', pick: true, fee: '₱100 to snorkel',
     desc: 'Snorkel straight from the shore over a protected reef.',
   },
   {
@@ -104,7 +113,7 @@ export const CURATED = [
     desc: 'Protected reef on the Larena coast, popular for snorkeling and diving.',
   },
   {
-    id: 'pitogo', name: 'Pitogo Cliff Nature Park', cats: ['views'], lat: 9.1346, lng: 123.52386, town: 'San Juan', near: true,
+    id: 'pitogo', name: 'Pitogo Cliff Nature Park', cats: ['views'], lat: 9.1346, lng: 123.52386, town: 'San Juan', near: true, fee: '₱30 + parking',
     desc: 'Cliffside park with wide sea views. Small entrance fee.',
   },
   {
